@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geosynthetics India: welcome to the world of geosynthetics</title>
+<meta name="description" content="Geosynthetics in India in one place: geocell, geotextile, geomembrane, geogrid and geocomposite explained, with a supplier directory, callback requests, function matrix, third-party testing labs, research, sustainability, IGS India, IRC and other bodies, conferences, Indian codes, design methods and value engineering savings.">
+<meta name="keywords" content="geosynthetics India, geocell, geotextile, geomembrane, geogrid, geocomposite, geosynthetic manufacturers, geosynthetic installers, IRC SP 59, sales contact, value engineering, geogrid cost saving, PVD, geosynthetics testing lab, IGS India, geosynthetics conference, geosynthetics supplier directory, geosynthetics research, geosynthetics sustainability, RE wall design, PVD design">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rcaswin39-design.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Geosynthetics India: materials, makers and applicators">
+<meta property="og:description" content="Every geosynthetic type with the companies that make and install it, and how to reach their sales teams.">
+<meta name="claude:search" content="A directory web page for geosynthetics: material segments for geotextile, geogrid, geocell, geomembrane, GCL, geocomposite, drains, geotubes and erosion mats, a filterable list of manufacturers with sales contacts, an applicators section, Indian and international codes, design methods and a FAQ. Deep green header with a labelled road and embankment cross-section and a search box.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<script type="application/ld+json" id="faqld">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a geocell used for?","acceptedAnswer":{"@type":"Answer","text":"A geocell is a honeycomb of welded HDPE strips that confines fill. It supports loads over weak subgrade, protects embankment slopes from erosion and lines channels."}},
+{"@type":"Question","name":"What is the difference between woven and nonwoven geotextile?","acceptedAnswer":{"@type":"Answer","text":"Woven geotextile is strong with low stretch and is used mainly for separation and stabilisation over soft soil. Nonwoven geotextile is thick and permeable and is used mainly for filtration, drainage and protecting liners."}},
+{"@type":"Question","name":"Which Indian code covers geogrids in road pavements?","acceptedAnswer":{"@type":"Answer","text":"IRC:SP:59-2019 gives design methods for geosynthetics in road pavements, and IS 17371:2020 is the BIS specification for geogrids in flexible pavements."}},
+{"@type":"Question","name":"What is a drainage geocomposite?","acceptedAnswer":{"@type":"Answer","text":"A drainage geocomposite is a plastic drainage core, often an HDPE geonet, bonded to a nonwoven geotextile filter. It carries water in its plane and can replace thick granular drainage layers."}},
+{"@type":"Question","name":"Where are geomembranes used?","acceptedAnswer":{"@type":"Answer","text":"HDPE and LLDPE geomembranes line ponds, reservoirs, canals, effluent lagoons and landfills, where water or leachate must be held back."}},
+{"@type":"Question","name":"Where can geosynthetics be tested in India?","acceptedAnswer":{"@type":"Answer","text":"Independent labs include BTRA in Mumbai, the Ministry of Textiles Centre of Excellence for geotextiles, ATIRA in Ahmedabad and CSIR-CRRI in New Delhi. Confirm accreditation and the exact test standard with the lab before sending samples."}},
+{"@type":"Question","name":"How do I get my company listed?","acceptedAnswer":{"@type":"Answer","text":"Send your company name, the materials you make or install, and a link to the contact page on your own website. Listings are added once the details are checked on that website."}},
+{"@type":"Question","name":"How much can geosynthetics save compared with conventional construction?","acceptedAnswer":{"@type":"Answer","text":"Typical figures are 20 to 30% less aggregate with PP geogrid in pavements, consolidation in months rather than years with vertical drains, 30 to 50% lower cost for reinforced soil walls than concrete walls, and lower overlay life-cycle cost with glass-fibre asphalt grids. Each project needs its own design."}}
+]}
+</script>
+<style>
+/* Colour palette: black #000000, navy #14213D, orange #FCA311, light grey #E5E5E5, white #FFFFFF */
+:root{color-scheme:light dark;--g:#14213d;--bg:light-dark(#ffffff,#000000);--ink:light-dark(#000000,#ffffff);--mute:light-dark(#495367,#b9bfcc);--line:light-dark(#cfcfcf,#2b3a5c);--lime:#fca311;--coral:light-dark(#c77700,#fca311);--panel:light-dark(#e5e5e5,#14213d);--hi:light-dark(#14213d,#fca311);--btn:light-dark(#14213d,#fca311);--btnink:light-dark(#ffffff,#000000)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5vw,52px);font-weight:700}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:700;margin-bottom:10px}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 12px}
+a{color:var(--hi)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.w{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:68ch;font-size:17px}
+header{background:var(--g);color:#fff}
+header .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:center}
+header p{color:#e5e5e5;font-size:17px;max-width:46ch}
+.find{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+.find input{flex:1 1 220px;font:16px Inter,sans-serif;min-height:48px;padding:0 16px;border-radius:12px;border:0;background:#fff;color:#000}
+.find input:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.find a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border-radius:12px;background:var(--lime);color:#14213d;font-weight:700;text-decoration:none}
+.figs{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;border-top:1px solid #2b3a5c;padding-top:16px}
+.figs div{font-size:14px;color:#e5e5e5}.figs b{display:block;font:700 30px/1 "Inter Tight",sans-serif;color:var(--lime)}
+svg.x{width:100%;height:auto;display:block}
+svg.x text{font:600 12.5px Inter,sans-serif;fill:#fff}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px}
+nav a:hover,nav a:focus-visible{background:var(--panel);outline:none}
+.scroll{overflow-x:auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.chips button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--btn);border-color:var(--btn);color:var(--btnink)}
+.chips button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.m{background:var(--panel);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.alt .m{background:var(--bg)}
+.tg{display:flex;flex-wrap:wrap;gap:6px}
+.tg span{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--bg);color:var(--hi)}
+.alt .tg span{background:var(--panel)}
+dl{margin:4px 0 0;display:grid;grid-template-columns:7em minmax(0,1fr);gap:6px 10px;font-size:15px}
+dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
+.co h3{font-size:22px}
+.co .src{font-size:13px;color:var(--mute);margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.co .none{color:var(--mute);font-size:15px}
+.empty{color:var(--mute);padding:20px 0}
+.dir{display:flex;flex-direction:column;gap:12px}
+.li{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;align-items:start}
+.li h3{font-size:21px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.li .ok{font:600 12.5px Inter,sans-serif;padding:3px 9px;border-radius:999px;background:var(--lime);color:#14213d}
+.li .city{color:var(--mute);font-size:15px;margin-top:4px}
+.li .pr{font-size:15px;margin-top:8px}
+.li .pr b{color:var(--mute);font-weight:600}
+.li .src{font-size:13px;color:var(--mute);margin-top:8px}
+.acts{display:flex;flex-direction:column;gap:8px;min-width:190px}
+.acts a{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px}
+.acts .pri{background:var(--btn);color:var(--btnink)}
+.acts .sec{border:1.5px solid var(--line);color:var(--ink)}
+.acts a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.acts .none{color:var(--mute);font-size:14px;max-width:22ch}
+.count{color:var(--mute);font-size:15px;margin:-8px 0 14px}
+.kick{font:700 14px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--lime);margin-bottom:10px}
+.hbtn{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.hbtn a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;border:1.5px solid #5b6b8c;color:#fff;font-weight:700;text-decoration:none}
+.hbtn a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.drn path{stroke-dasharray:10 7;animation:up 1.6s linear infinite}
+.flow path{animation:dash 3s linear infinite}
+svg.x text{opacity:0;animation:fade .6s ease forwards}
+@keyframes up{to{stroke-dashoffset:34}}@keyframes dash{to{stroke-dashoffset:-40}}@keyframes fade{to{opacity:1}}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.drn path,.flow path{animation:none}svg.x text{animation:none;opacity:1}.rv{opacity:1;transform:none;transition:none}}
+.mx{overflow-x:auto;margin-top:28px;border:1px solid var(--line);border-radius:14px}
+.mx table{border-collapse:collapse;width:100%;min-width:760px;font-size:15px}
+.mx th,.mx td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:center}
+.mx th:first-child,.mx td:first-child{text-align:left;position:sticky;left:0;background:var(--bg)}
+.mx thead th{font-size:13.5px;color:var(--mute);font-weight:600}
+.mx tbody tr:last-child td{border-bottom:0}
+.mx .y{color:var(--g);font-size:20px;line-height:1}.mx .s{color:var(--hi);font-size:20px;line-height:1;opacity:.7}
+.mx caption{caption-side:bottom;text-align:left;padding:10px 12px;color:var(--mute);font-size:14px}
+:root{--gh:light-dark(#14213d,#fca311)}.mx .y{color:var(--gh)}
+.car{position:relative;border-radius:18px;overflow:hidden;background:var(--g);color:#fff;min-height:250px}
+.sl{display:none;padding:clamp(22px,4vw,44px);grid-template-columns:minmax(0,1fr);gap:10px;min-height:250px;align-content:center}
+.sl.on{display:grid;animation:fade .5s ease}
+.sl .tag{justify-self:start;font:700 12.5px Inter,sans-serif;padding:4px 10px;border-radius:999px;background:var(--lime);color:#14213d}
+.sl .tag.ph{background:#ffd9d2;color:#7a1f10}
+.sl h3{font-size:clamp(22px,3vw,30px);color:#fff}
+.sl p{margin:0;color:#e5e5e5;max-width:70ch}
+.sl a{color:var(--lime);font-weight:700}
+.cc{display:flex;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+.cc button{font:700 15px Inter,sans-serif;min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.cc button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.dots{display:flex;gap:6px}.dots button{min-width:28px;min-height:28px;padding:0;border-radius:999px;font-size:0}
+.dots button[aria-current=true]{background:var(--btn);border-color:var(--btn)}
+.prof blockquote{margin:6px 0 0;padding:10px 14px;border-left:3px solid var(--coral);font-size:16px;font-style:italic}
+.prof .src,.sx .src{font-size:13px;color:var(--mute);margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.sx table{border-collapse:collapse;width:100%;font-size:15px}
+.sx th,.sx td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+.sx td.n{font:700 18px "Inter Tight",sans-serif;color:var(--hi);white-space:nowrap}
+.samp{font:700 12.5px Inter,sans-serif;align-self:flex-start;padding:3px 9px;border-radius:999px;background:#ffd9d2;color:#7a1f10}
+.trust{background:var(--lime);color:#14213d;border-radius:14px;padding:18px 20px;margin-top:18px}
+.cb{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:16px}
+.cb label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.cb input,.cb select,.cb textarea{font:16px Inter,sans-serif;min-height:46px;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.cb textarea{min-height:96px;grid-column:1/-1}
+.cb .full{grid-column:1/-1}
+.cb input:focus-visible,.cb select:focus-visible,.cb textarea:focus-visible{outline:3px solid var(--coral);outline-offset:1px}
+.cb button{justify-self:start;font:700 16px Inter,sans-serif;min-height:48px;padding:0 22px;border-radius:12px;border:0;background:var(--btn);color:var(--btnink);cursor:pointer}
+.cb button[disabled]{opacity:.55;cursor:not-allowed}
+.cbmsg{font-size:15px;color:var(--mute);margin-top:10px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px}
+.rows{list-style:none;margin:12px 0 0;padding:0}
+.rows li{padding:14px 0;border-bottom:1px solid var(--line);display:grid;gap:4px}
+.rows li b{font-size:17px}
+.rows .meta{font-size:14px;color:var(--hi);font-weight:600}
+.rows .meta.past{color:var(--mute)}
+.rows p{margin:0;font-size:15px;color:var(--mute)}
+@media(max-width:640px){.li{grid-template-columns:1fr}.acts{flex-direction:row;flex-wrap:wrap;min-width:0}.acts a{flex:1 1 140px}}
+.codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:28px}
+.codes ul{list-style:none;margin:10px 0 0;padding:0}
+.codes li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.codes li b{display:block;font-size:15.5px}
+.codes li span{color:var(--mute)}
+.alt{background:var(--panel)}
+.d{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr);gap:8px 24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.d h3{color:var(--hi)}
+.d p{margin:0 0 6px}
+.eq{font:500 15px/1.5 ui-monospace,Menlo,Consolas,monospace;background:var(--bg);border-radius:8px;padding:8px 12px;display:inline-block;margin:4px 0}
+.list{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.join{background:var(--g);color:#fff;border-radius:16px;padding:24px}
+.join p{color:#e5e5e5}
+.join ol{margin:0;padding-left:20px;color:#fff}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{font-weight:600;font-size:17px;cursor:pointer;min-height:32px}
+details p{margin:10px 0 0;color:var(--mute)}
+footer{background:var(--g);color:#e5e5e5;font-size:14px}
+footer a{color:var(--lime)}
+footer ul{padding-left:18px;columns:2 320px;margin:10px 0 16px}
+.note{font-size:13px;color:var(--mute)}
+.ve{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px;margin-top:18px}
+.ve article{background:var(--panel);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.alt .ve article{background:var(--bg)}
+.ve .big{font:700 30px/1.1 "Inter Tight",Inter,sans-serif;color:var(--hi)}
+.ve .src{font-size:13px;color:var(--mute);margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+@media(max-width:860px){header .w,.d,.list{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== Buy geosynthetics form and How we work flow chart ===== */
+.hbtn a.qb{background:var(--lime);border-color:var(--lime);color:#14213d}
+.m .qt{align-self:flex-start;margin-top:auto;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--btn);color:var(--btnink);font-weight:700;text-decoration:none;font-size:15px}
+.m .qt:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+:root{--err:light-dark(#b42318,#ff8a75)}
+.bq fieldset{border:0;margin:0 0 8px;padding:20px 0 24px;border-top:1px solid var(--line);align-items:start}
+.bq fieldset:first-of-type{border-top:0;padding-top:4px}
+.bq legend{font:700 20px/1.2 "Inter Tight",Inter,sans-serif;padding:0;margin-bottom:2px;color:var(--hi)}
+.bq .op{font-weight:500;color:var(--mute);font-size:14px}
+.bq .hint{margin:0;color:var(--mute);font-size:15px}
+.bq .err{color:var(--err);font-weight:600;font-size:14px}
+.bq .err:empty{display:none}
+.bq [aria-invalid=true]{border-color:var(--err)}
+.bq .qu{display:flex;gap:8px}.bq .qu input{flex:1 1 60%}.bq .qu select{flex:1 1 40%}
+.bq .eta{margin:0;padding:12px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-size:15px}
+.bq .eta:empty{display:none}
+.bq .eta b{color:var(--hi)}
+.cb .tk{display:flex;align-items:center;gap:10px;font-weight:500;min-height:44px}
+.cb .tk input{min-height:0;width:20px;height:20px;padding:0;margin:0;flex:none;accent-color:var(--btn)}
+.bq .ticks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2px 14px}
+.bq .fpick{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:4px}
+.cb .fpick button{justify-self:auto}
+.bq .fl{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.bq .fl:empty{display:none}
+.bq .fl li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:15px}
+.bq .fl li span{overflow-wrap:anywhere}
+.cb .fl button{font:600 14px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink)}
+.bq .fwarn{margin:0 0 12px;padding:12px 14px;border-radius:10px;background:#ffd9d2;color:#7a1f10;font-size:15px}
+.bq .bqb{display:flex;flex-wrap:wrap;gap:10px}
+.bq .bqb button,.bq .bqb a{display:inline-flex;align-items:center;font:700 16px Inter,sans-serif;min-height:48px;padding:0 20px;border-radius:12px;cursor:pointer;text-decoration:none}
+.bq .bqb .pri{border:0;background:var(--btn);color:var(--btnink)}
+.bq .bqb .sec{border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.bq .bqb [aria-disabled=true]{opacity:.55;cursor:not-allowed}
+.bq #bqto{margin:10px 0 0}
+.bq .bqb button:focus-visible,.bq .bqb a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.bq .out{width:100%;min-height:200px;margin-top:10px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fc{position:relative;display:flex;flex-direction:column;align-items:stretch;gap:0;margin-top:22px;padding-right:46px;max-width:720px}
+.fc .st{background:var(--panel);border-radius:14px;padding:16px}
+.fc .sk{display:block;font:700 13px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+.fc .st h3{font-size:19px;margin-bottom:14px}
+.fc ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:30px}
+.fc .sp{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.fc .sp b{display:block;font-size:16px;line-height:1.3}
+.fc .sp p{margin:2px 0 0;font-size:14.5px;color:var(--mute);line-height:1.45}
+.fc .sn{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:999px;background:var(--btn);color:var(--btnink);font:700 15px "Inter Tight",Inter,sans-serif;border:1.5px solid var(--lime)}
+.fc .sp:not(:last-child)::before{content:"";position:absolute;left:50%;top:100%;width:2px;height:20px;margin-left:-1px;background:var(--mute)}
+.fc .sp:not(:last-child)::after{content:"";position:absolute;left:50%;top:calc(100% + 18px);margin-left:-6px;border:6px solid transparent;border-top:8px solid var(--mute);border-bottom:0}
+.fc .you{background:var(--lime);border:2px solid #14213d}
+.fc .you b,.fc .you p{color:#14213d}
+.fc .you .sn{background:#14213d;color:#fff}
+.fc .yb{justify-self:start;display:inline-block;margin-top:6px;font:700 12.5px Inter,sans-serif;padding:3px 9px;border-radius:999px;background:#14213d;color:var(--lime)}
+.fc .sa{display:flex;justify-content:center;align-items:center;color:var(--mute);height:40px}
+.fc .sa svg{width:36px;height:24px;transform:rotate(90deg)}
+.fc .ret{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;color:var(--err)}
+.fc .ret text{font:700 13px Inter,sans-serif;fill:currentColor}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--btn);color:var(--btnink);font-weight:700;text-decoration:none;margin-top:28px}
+.go:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+/* ===== Case studies and photos ===== */
+.cases{background:var(--g);color:#fff}
+.cases .lead{color:#e5e5e5}
+.cases .grid{margin-top:22px}
+.cs{background:var(--bg);color:var(--ink);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:84px}
+.cs .in{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cs .tg span{background:var(--panel)}
+.cs .big{font:700 27px/1.12 "Inter Tight",Inter,sans-serif;color:var(--hi)}
+.cs .pl{color:var(--mute);font-size:15px;margin-top:-4px}
+.cs dl{grid-template-columns:5.2em minmax(0,1fr);margin-bottom:6px}
+.cs .src{font-size:13px;color:var(--mute);margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.cs .src b{color:var(--ink)}
+.cs .qt{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:var(--btn);color:var(--btnink);font-weight:700;text-decoration:none;font-size:15px;margin-top:6px}
+.cs .qt:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.pic{margin:0}
+.pic img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.pic figcaption{font-size:13px;color:var(--mute);padding:6px 20px 0}
+.m .pic{margin:-20px -20px 4px}
+.m .pic img{border-radius:14px 14px 0 0}
+@media(min-width:1060px){.fc{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr) 40px minmax(0,1fr) 40px minmax(0,1fr);align-items:start;padding-right:0;padding-bottom:64px;max-width:none}.fc .sa{height:auto;margin-top:22px}.fc .sa svg{transform:none}}
+.guide{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}.guide a{font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px;background:var(--bg);color:var(--hi);text-decoration:none;border:1.5px solid var(--line)}.guide a:hover{border-color:var(--hi)}.alt .guide a{background:var(--bg)}
+/* ===== Corporate layer: top bar, search panel, card shadows (palette 000000 14213D FCA311 E5E5E5 FFFFFF) ===== */
+:root{--shadow:0 1px 2px rgba(20,33,61,.08),0 4px 14px rgba(20,33,61,.08);--shadow-up:0 2px 4px rgba(20,33,61,.1),0 12px 28px rgba(20,33,61,.16)}
+.topbar{background:#14213d;color:#fff;border-bottom:1px solid #2b3a5c}
+.topbar .tw{max-width:1240px;margin:0 auto;padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:#fff;font-weight:800;text-decoration:none;font-size:18px}
+.brand::before{content:"";width:28px;height:28px;border-radius:8px;flex:none;background:#fca311;box-shadow:inset -8px -8px 0 rgba(0,0,0,.18)}
+.mainnav{display:flex;gap:2px;overflow-x:auto;flex:1 1 auto;justify-content:flex-end}
+.mainnav a{flex:none;color:#e5e5e5;text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:8px}
+.mainnav a:hover{background:rgba(255,255,255,.08);color:#fff}
+.topbar a:focus-visible{outline:3px solid #fca311;outline-offset:2px;border-radius:6px}
+header{background:linear-gradient(160deg,#14213d 0%,#0b1426 100%)}
+.find{background:#fff;padding:8px;border-radius:16px;box-shadow:0 14px 36px rgba(0,0,0,.35);margin-top:24px;max-width:640px}
+.find input{border:1.5px solid #e5e5e5;border-radius:10px}
+.find a{border-radius:10px;padding:0 22px}
+svg.x{border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+nav{box-shadow:0 2px 12px rgba(20,33,61,.07)}
+.m,.alt .m,.ve article,.alt .ve article,.li,.cs{box-shadow:var(--shadow);border:1px solid var(--line);transition:box-shadow .2s,border-color .2s}
+.m:hover,.ve article:hover,.li:hover{box-shadow:var(--shadow-up);border-color:light-dark(#fca311,#fca311)}
+.mx{box-shadow:var(--shadow)}
+details summary{list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:light-dark(#14213d,#fca311);font-size:22px;line-height:1;font-weight:500}
+details[open] summary::after{content:"\2212"}
+@media (prefers-reduced-motion:reduce){.m,.ve article,.li,.cs{transition:none}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="tw">
+ <a class="brand" href="/">Geosynthetics India</a>
+ <div class="mainnav" role="navigation" aria-label="Main"><a href="/materials/">Materials</a><a href="/applications/">Applications</a><a href="/suppliers/">Suppliers</a><a href="/testing-labs/">Testing labs</a><a href="/codes-and-standards/">Codes and design</a><a href="#buy">Get a quote</a></div>
+</div></div>
+<header class="band">
+ <div class="w">
+  <div>
+   <div class="kick">Geosynthetics India</div>
+   <h1>Welcome to the world of geosynthetics</h1>
+   <p>Materials, suppliers, testing labs, research and design support for Indian projects, in one place.</p>
+   <form class="find" role="search" id="sf">
+    <label for="q" style="position:absolute;left:-9999px">Search companies or materials</label>
+    <input id="q" type="search" placeholder="Search a company or material, e.g. geocell" autocomplete="off">
+    <a href="#makers">Find a supplier</a>
+   </form>
+   <div class="hbtn"><a class="qb" href="#buy">Get a quote</a><a href="#callback">Request a callback</a><a href="#research">Explore research</a></div>
+   <div class="figs" id="figs"></div>
+  </div>
+  <svg class="x" viewBox="0 0 640 380" role="img" aria-label="Cross-section of a road on an embankment over soft clay, showing where each geosynthetic sits">
+   <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24365f"/><stop offset="1" stop-color="#14213d"/></linearGradient>
+    <linearGradient id="clay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b5a45"/><stop offset="1" stop-color="#3f342a"/></linearGradient>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 6H12M6 0V12" stroke="#fca311" stroke-width="1.6" opacity=".85"/></pattern>
+    <pattern id="cell" width="22" height="14" patternUnits="userSpaceOnUse"><path d="M0 7 Q5.5 0 11 7 Q16.5 14 22 7" fill="none" stroke="#fca311" stroke-width="1.4"/></pattern>
+   </defs>
+   <rect width="640" height="380" fill="url(#sky)"/>
+   <rect x="0" y="262" width="640" height="118" fill="url(#clay)"/>
+   <g class="drn" stroke="#ffffff" stroke-width="3"><path d="M170 262V372M210 262V372M250 262V372M290 262V372M330 262V372M370 262V372M410 262V372M450 262V372"/></g>
+   <rect x="96" y="256" width="448" height="6" fill="#f4f4f0"/>
+   <rect x="96" y="249" width="448" height="6" fill="url(#grid)"/>
+   <path d="M96 249 L196 150 H444 L544 249Z" fill="#a48a62"/>
+   <path d="M196 150 L96 249 H160 Z" fill="#8c7452"/>
+   <path d="M444 150 L544 249 L530 249 L432 152Z" fill="url(#cell)"/>
+   <path d="M444 150 L544 249" stroke="#fca311" stroke-width="2"/>
+   <g class="flow" stroke="#fca311" stroke-width="2" stroke-dasharray="6 4" opacity=".8"><path d="M150 200H490M123 226H517"/></g>
+   <rect x="196" y="138" width="248" height="12" fill="#c9b48c"/>
+   <rect x="196" y="135" width="248" height="3" fill="url(#grid)"/>
+   <rect x="196" y="122" width="248" height="13" fill="#2b2f2e"/>
+   <rect x="196" y="119" width="248" height="3" fill="#fca311"/>
+   <rect x="196" y="110" width="248" height="9" fill="#1d201f"/>
+   <path d="M30 249 Q60 280 92 249" fill="none" stroke="#111" stroke-width="5"/>
+   <path d="M444 116 H520 V60" stroke="#fca311" fill="none"/><text style="animation-delay:0.48s" x="455" y="52">Asphalt interlayer grid</text>
+   <path d="M200 136 H130 V92" stroke="#fca311" fill="none"/><text style="animation-delay:0.66s" x="40" y="84">Base geogrid</text>
+   <path d="M520 205 H600 V170" stroke="#fca311" fill="none"/><text style="animation-delay:0.84s" x="532" y="162">Geocell facing</text>
+   <path d="M150 200 H40 V150" stroke="#fca311" fill="none"/><text style="animation-delay:1.02s" x="14" y="142">Reinforcing layers</text>
+   <text style="animation-delay:1.20s" x="370" y="244">Basal geogrid + separator</text>
+   <text style="animation-delay:1.38s" x="474" y="320">Vertical drains</text>
+   <path d="M60 266 V300" stroke="#fca311"/><text style="animation-delay:1.56s" x="14" y="316">Geomembrane-lined ditch</text>
+   <text style="animation-delay:1.74s" x="230" y="346" style="font-size:13px">Soft clay foundation</text>
+  </svg>
+ </div>
+</header>
+
+<nav aria-label="Sections"><div class="scroll">
+ <a href="/materials/">Material guides</a><a href="/applications/">Applications</a><a href="#spotlight">Spotlight</a><a href="#materials">Materials</a><a href="#cases">Case studies</a><a href="#makers">Suppliers</a><a href="#buy">Buy</a><a href="#how">How we work</a><a href="#callback">Callback</a><a href="#labs">Testing labs</a><a href="#design">Design</a><a href="#savings">Savings</a><a href="#sustain">Sustainability</a><a href="#research">Research</a><a href="#bodies">Bodies and events</a><a href="#codes">Codes</a><a href="#faq">FAQ</a>
+</div></nav>
+
+<main>
+<section class="band" id="spotlight"><div class="w">
+ <h2>In the spotlight</h2>
+ <p class="lead">Notable geosynthetics projects and news from the industry.</p>
+ <div class="car" id="car" aria-roledescription="carousel" aria-label="Geosynthetics spotlight"></div>
+ <div class="cc"><button type="button" id="prev" aria-label="Previous slide">‹</button><div class="dots" id="dots"></div><button type="button" id="next" aria-label="Next slide">›</button><button type="button" id="play" aria-label="Pause slides">Pause</button></div>
+</div></section>
+
+<section class="band alt" id="materials"><div class="w">
+ <h2>Geosynthetic materials</h2>
+ <p class="lead">What each material does, what it is made of, where it goes and how it is tested. Pick a material to see who supplies it.</p>
+ <p style="margin:6px 0 0;font-weight:600">Read the full guide for each material:</p>
+ <div class="guide"><a href="/materials/geotextile/">Geotextile</a><a href="/materials/geogrid/">Geogrid</a><a href="/materials/asphalt-interlayer-grid/">Asphalt interlayer grid</a><a href="/materials/geocell/">Geocell</a><a href="/materials/geomembrane/">Geomembrane</a><a href="/materials/geosynthetic-clay-liner/">Geosynthetic clay liner (GCL)</a><a href="/materials/drainage-geocomposite/">Drainage geocomposite</a><a href="/materials/prefabricated-vertical-drain/">Prefabricated vertical drain (PVD)</a><a href="/materials/geotube-geobag/">Geotube and geobag</a><a href="/materials/erosion-control-mat/">Erosion control mat</a><a href="/materials/gabion/">Gabion</a></div>
+ <div class="grid" id="mats"></div>
+ <h3 style="margin-top:36px">Function matrix</h3>
+ <p class="lead" style="margin-top:6px">Which material does which job. Use it to shortlist materials before you look for suppliers.</p>
+ <div class="mx" tabindex="0" role="region" aria-label="Function matrix of geosynthetic materials"><table id="mx"></table></div>
+</div></section>
+
+<section class="band cases" id="cases"><div class="w">
+ <h2>Case studies</h2>
+ <p class="lead">One real Indian project for each material: the problem, what was used and what happened. These are published industry projects, not our own orders. Each card links to its source and says who reported it.</p>
+ <div class="grid" id="csg"></div>
+</div></section>
+
+<section class="band" id="makers"><div class="w">
+ <h2>Supplier directory</h2>
+ <p class="lead">Find manufacturers by material, then send an enquiry or open their own contact page. Contact links come only from each company's website. A "Verified contact" badge means we checked it there.</p>
+ <div class="chips" id="chips" role="group" aria-label="Filter suppliers by material"></div>
+ <p class="count" id="cnt" aria-live="polite"></p>
+ <div class="dir" id="cos"></div>
+</div></section>
+
+<section class="band alt" id="buy"><div class="w">
+ <h2>Buy geosynthetics</h2>
+ <p class="lead">Tell us what you need. We study it, find the exact product and arrange supply to your site.</p>
+ <form class="bq" id="bqf" novalidate>
+  <fieldset class="cb"><legend>Your requirement</legend>
+   <label>Material<select name="mat" id="bqmat" aria-describedby="e-mat"></select><span class="err" id="e-mat"></span></label>
+   <label>Quantity<span class="qu"><input name="qty" id="bqqty" inputmode="decimal" placeholder="e.g. 5000" aria-describedby="e-qty"><select name="unit" aria-label="Unit"><option>sq m</option><option>running m</option><option>rolls</option><option>numbers</option><option>tonnes</option></select></span><span class="err" id="e-qty"></span></label>
+   <label>Purpose<select name="purpose" aria-describedby="e-purpose"><option value="">Choose the purpose</option><option>Road or highway</option><option>Railway</option><option>Retaining wall or slope</option><option>Soft ground improvement</option><option>Pond or canal lining</option><option>Landfill</option><option>Drainage</option><option>Erosion control</option><option>Industrial floor or yard</option><option>Other</option></select><span class="err" id="e-purpose"></span></label>
+   <p class="eta full" id="bqeta" aria-live="polite"></p>
+   <label class="full"><span>Specification, if known <span class="op">(optional)</span></span><textarea name="spec" placeholder="e.g. grade, strength, thickness or the spec clause"></textarea></label>
+  </fieldset>
+  <fieldset class="cb"><legend>BOQ or drawing</legend>
+   <div class="full">
+    <p class="hint">Share your BOQ or a photo of it. We will study it and suggest the exact product.</p>
+    <div class="fpick"><button type="button" id="bqpick" aria-describedby="e-file">Choose files</button><span class="note">PDF, Excel, Word, JPG or PNG. You can choose several. <span class="op">(optional)</span></span></div>
+    <input type="file" id="bqfile" multiple accept=".pdf,.xls,.xlsx,.doc,.docx,.jpg,.jpeg,.png" hidden>
+    <ul class="fl" id="bqfl" aria-label="Files you chose"></ul>
+    <span class="err" id="e-file" aria-live="polite"></span>
+   </div>
+  </fieldset>
+  <fieldset class="cb"><legend>Documents you need from us</legend>
+   <p class="hint full">Optional. Tick what you want with the quote.</p>
+   <div class="ticks full"><label class="tk"><input type="checkbox" name="docs" value="Manufacturer&#39;s test certificate">Manufacturer's test certificate</label><label class="tk"><input type="checkbox" name="docs" value="Third-party lab report">Third-party lab report</label><label class="tk"><input type="checkbox" name="docs" value="IRC / MoRTH / BIS compliance">IRC / MoRTH / BIS compliance</label><label class="tk"><input type="checkbox" name="docs" value="Past project references">Past project references</label><label class="tk"><input type="checkbox" name="docs" value="Technical design or calculation">Technical design or calculation</label></div>
+  </fieldset>
+  <fieldset class="cb"><legend>Delivery and contact</legend>
+   <label class="full">Delivery address<textarea name="addr" autocomplete="street-address" placeholder="Site name, road, area or landmark" aria-describedby="e-addr"></textarea><span class="err" id="e-addr"></span></label>
+   <label>City<input name="city" autocomplete="address-level2" aria-describedby="e-city"><span class="err" id="e-city"></span></label>
+   <label>State<select name="state" autocomplete="address-level1" aria-describedby="e-state"><option value="">Choose the state</option><option>Andaman and Nicobar Islands</option><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chandigarh</option><option>Chhattisgarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jammu and Kashmir</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Ladakh</option><option>Lakshadweep</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Puducherry</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option></select><span class="err" id="e-state"></span></label>
+   <label>PIN code<input name="pin" inputmode="numeric" maxlength="6" autocomplete="postal-code" placeholder="6 digits" aria-describedby="e-pin"><span class="err" id="e-pin"></span></label>
+   <label><span>Date needed on site <span class="op">(optional)</span></span><input name="need" type="date" id="bqneed" aria-describedby="e-need"><span class="err" id="e-need"></span></label>
+   <label>Your name<input name="name" autocomplete="name" aria-describedby="e-name"><span class="err" id="e-name"></span></label>
+   <label>Phone number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile" aria-describedby="e-phone"><span class="err" id="e-phone"></span></label>
+   <label><span>Company <span class="op">(optional)</span></span><input name="co" autocomplete="organization"></label>
+   <label><span>Email <span class="op">(optional)</span></span><input name="email" type="email" autocomplete="email" aria-describedby="e-email"><span class="err" id="e-email"></span></label>
+  </fieldset>
+  <div class="bqsend">
+   <p class="fwarn" id="bqfwarn" hidden></p>
+   <div class="bqb"><a class="pri" id="bqwa" href="#buy" target="_blank" rel="noopener" role="button">Send on WhatsApp</a><a class="pri" id="bqem" href="#buy" target="_blank" rel="noopener" role="button">Send by email</a><button type="button" class="sec" id="bqcp">Copy enquiry</button></div>
+   <p class="note" id="bqto" hidden></p>
+   <p class="cbmsg" id="bqmsg" aria-live="polite"></p>
+   <textarea id="bqout" class="out" readonly hidden aria-label="Your enquiry, ready to copy"></textarea>
+  </div>
+ </form>
+</div></section>
+
+<section class="band" id="how"><div class="w">
+ <h2>How we work</h2>
+ <p class="lead">From your enquiry to material on your site, in 11 steps. Step 8 is the one you do.</p>
+ <div class="fc" id="fc">
+  <div class="st"><span class="sk">Stage A</span><h3>We study your requirement</h3><ol>
+   <li class="sp"><span class="sn">1</span><div><b>Analyse the requirement</b><p>We read your BOQ, purpose and quantity.</p></div></li>
+   <li class="sp" id="fs2"><span class="sn">2</span><div><b>Select the exact product</b><p>We match the material, grade and specification.</p></div></li>
+  </ol></div>
+  <div class="sa" aria-hidden="true"><svg viewBox="0 0 36 24"><path d="M3 12H25" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M23 5L33 12L23 19Z" fill="currentColor"/></svg></div>
+  <div class="st"><span class="sk">Stage B</span><h3>We source it</h3><ol>
+   <li class="sp"><span class="sn">3</span><div><b>Find suppliers</b><p>We check who makes and supplies it in India and abroad.</p></div></li>
+   <li class="sp"><span class="sn">4</span><div><b>Compare prices</b><p>We check each company's price.</p></div></li>
+   <li class="sp"><span class="sn">5</span><div><b>Check credentials</b><p>We confirm the certificates and references you asked for.</p></div></li>
+   <li class="sp"><span class="sn">6</span><div><b>Check the technical design</b><p>We confirm the product meets your design.</p></div></li>
+  </ol></div>
+  <div class="sa" aria-hidden="true"><svg viewBox="0 0 36 24"><path d="M3 12H25" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M23 5L33 12L23 19Z" fill="currentColor"/></svg></div>
+  <div class="st"><span class="sk">Stage C</span><h3>You approve</h3><ol>
+   <li class="sp" id="fs7"><span class="sn">7</span><div><b>Submit to you</b><p>We send the credentials, design and price.</p><span class="sr">If changes are needed, we go back to step 2.</span></div></li>
+   <li class="sp you"><span class="sn">8</span><div><b>You send the PO</b><p>You approve and issue the purchase order.</p><span class="yb">Your step</span></div></li>
+  </ol></div>
+  <div class="sa" aria-hidden="true"><svg viewBox="0 0 36 24"><path d="M3 12H25" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M23 5L33 12L23 19Z" fill="currentColor"/></svg></div>
+  <div class="st"><span class="sk">Stage D</span><h3>We deliver</h3><ol>
+   <li class="sp"><span class="sn">9</span><div><b>Arrange delivery</b><p>We plan dispatch to your site address.</p></div></li>
+   <li class="sp"><span class="sn">10</span><div><b>Update you</b><p>We message you the dispatch and arrival details.</p></div></li>
+   <li class="sp"><span class="sn">11</span><div><b>Delivered</b><p>The material reaches your site.</p></div></li>
+  </ol></div>
+  <svg class="ret" id="fcret" aria-hidden="true"><defs><marker id="fcah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="currentColor"/></marker></defs><path id="fcpath" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#fcah)"/><text id="fctxt">Changes needed</text></svg>
+ </div>
+ <a class="go" href="#buy">Start your enquiry</a>
+</div></section>
+
+<section class="band alt" id="callback"><div class="w">
+ <h2>Request a callback</h2>
+ <p class="lead">Tell us what you need and leave a number. A supplier or our team will call you back about supply and delivery.</p>
+ <form class="cb" id="cbf" novalidate>
+  <label>Your name<input name="name" autocomplete="name" required></label>
+  <label>Phone number<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+  <label>City<input name="city" autocomplete="address-level2"></label>
+  <label>Material needed<select name="mat" id="cbmat"></select></label>
+  <label class="full">Project and quantity<input name="qty" placeholder="e.g. 20,000 sq m geogrid for a state highway"></label>
+  <textarea name="msg" aria-label="Anything else" placeholder="Anything else"></textarea>
+  <button type="submit" id="cbbtn">Request a callback</button>
+ </form>
+ <p class="cbmsg" id="cbmsg" aria-live="polite"></p>
+</div></section>
+
+<section class="band" id="applicators"><div class="w">
+ <div class="list">
+  <div>
+   <h2>Applicators and installers</h2>
+   <p class="lead">Specialist firms that design, supply and install geosynthetics on site, such as geomembrane welding, reinforced soil walls and geocell slopes.</p>
+   <div id="aps"></div>
+  </div>
+  <div class="join">
+   <h3 style="color:#fff;margin-bottom:10px">Get your company listed</h3>
+   <p>Manufacturers, distributors and installers can be added free. Send these three things to the site team:</p>
+   <ol>
+    <li>Company name and city</li>
+    <li>Materials you make, supply or install</li>
+    <li>The contact page on your own website</li>
+   </ol>
+  </div>
+ </div>
+</div></section>
+
+<section class="band alt" id="labs"><div class="w">
+ <h2>Third-party testing labs</h2>
+ <p class="lead">Independent labs in India that test geosynthetics to ASTM, ISO and IS methods. Confirm accreditation, the exact test standard and turnaround with the lab before sending samples.</p>
+ <div class="grid" id="lb"></div>
+</div></section>
+
+<section class="band" id="design"><div class="w">
+ <h2>Design methods by application</h2>
+ <p class="lead">Each method starts from the function the geosynthetic must perform, then checks strength over the design life with reduction factors.</p>
+ <p style="margin:6px 0 0;font-weight:600">Guides by application:</p>
+ <div class="guide"><a href="/applications/road-pavements/">Road pavements</a><a href="/applications/reinforced-soil-walls-slopes/">Reinforced soil walls and slopes</a><a href="/applications/embankments-soft-soil/">Embankments on soft soil</a><a href="/applications/landfills-ponds-canal-lining/">Landfills, ponds and canal lining</a><a href="/applications/erosion-coastal-protection/">Erosion and coastal protection</a><a href="/codes-and-standards/">All codes and design methods</a></div>
+ <div id="ds"></div>
+ <h3 style="margin-top:36px">Design consultants</h3>
+ <p class="lead" style="margin-top:6px">Independent designers for geosynthetic-reinforced pavements, PVD ground improvement and RE walls. The listings below are samples that show how consultants will appear; they are not real firms.</p>
+ <div class="grid" id="cons"></div>
+ <div class="trust"><b>Neutral, trusted designs.</b> Listed consultants design to the IRC, BIS and FHWA methods above and do not favour any brand. Where a project needs it, the design can be sent for independent proof checking, for example by an IIT.</div>
+</div></section>
+
+<section class="band alt" id="savings"><div class="w">
+ <h2>Value engineering solutions</h2>
+ <p class="lead">What geosynthetics typically save against the conventional way of building the same thing. Savings depend on subgrade strength, traffic, loading and the product, so check each project with a design.</p>
+ <div class="ve">
+  <article>
+   <h3>PP geogrid in road pavements</h3>
+   <div class="big">20 to 30% less aggregate</div>
+   <dl><dt>Compared with</dt><dd>An unreinforced granular base and subbase designed for the same traffic</dd>
+   <dt>Evidence</dt><dd>A 2020 study using IRC:SP:59 methods found a 28 to 45% thinner aggregate layer by the layer coefficient ratio method and 10 to 30% by the traffic benefit ratio method, on subgrades of CBR 3 to 5%. For 50 msa on CBR 3%, crushed aggregate fell from about 11,350 to 7,180 to 8,050 tonnes per km.</dd></dl>
+   <p class="src">Source: <a href="https://frontiersin.org/articles/10.3389/fbuil.2020.00071/full">Frontiers in Built Environment, 2020</a></p>
+  </article>
+  <article>
+   <h3>Prefabricated vertical drains</h3>
+   <div class="big">Months, not years</div>
+   <dl><dt>Compared with</dt><dd>Waiting for soft clay to consolidate under an embankment without drains</dd>
+   <dt>Evidence</dt><dd>On one project, 90% consolidation of a thick clay layer was predicted to take about 13 years without drains. With drains at 1.5 m spacing, the target was 6 months, and consolidation ran about 25 times faster. Iowa DOT sets drain spacing to reach about 90% consolidation in 3 to 4 months. Drains speed up settlement but do not reduce it.</dd></dl>
+   <p class="src">Sources: <a href="https://www.geoengineer.org/education/web-class-projects/cee-542-soil-site-improve-winter-2014/assignments/prefabricated-vertical-drains">Geoengineer.org case study</a>, <a href="https://iowadot.gov/design-manual/chapter-200-geotechnical-design/200f-7-prefabricated-vertical-wick-drains-pvds">Iowa DOT design manual</a></p>
+  </article>
+  <article>
+   <h3>Glass-fibre asphalt grid (such as GlasGrid)</h3>
+   <div class="big">1.5 to 2 times lower life-cycle cost</div>
+   <dl><dt>Compared with</dt><dd>An unreinforced asphalt overlay that cracks again over the old cracks</dd>
+   <dt>Evidence</dt><dd>The maker states the grid delays reflective cracking 2 to 3 times and about halves future maintenance spending. In a full-scale IFSTTAR test it cites, the plain section was about 70% cracked after 800,000 load cycles, while the grid section had no cracks at 1.2 million.</dd></dl>
+   <p class="src">Source: maker's figures, <a href="https://www.adfors.com/sites/hps-mac3-adfors-us/files/2021-08/Geogrid%20ADFORS%20GlasGrid%20brochure%20EN_0.pdf">ADFORS GlasGrid brochure</a></p>
+  </article>
+  <article>
+   <h3>Reinforced soil walls</h3>
+   <div class="big">30 to 50% lower cost</div>
+   <dl><dt>Compared with</dt><dd>Cast-in-place reinforced concrete retaining walls</dd>
+   <dt>Evidence</dt><dd>Mechanically stabilised earth walls with geogrid or strip reinforcement generally cost 30 to 50% less than cast-in-place concrete walls, with the saving growing with wall height. They also tolerate more settlement on soft ground.</dd></dl>
+   <p class="src">Source: <a href="https://onlinepubs.trb.org/onlinepubs/trnews/trnews249rpo.pdf">TR News, Transportation Research Board</a></p>
+  </article>
+  <article>
+   <h3>Geocell base over weak subgrade</h3>
+   <div class="big">About 45% thinner base</div>
+   <dl><dt>Compared with</dt><dd>An unreinforced granular base layer</dd>
+   <dt>Evidence</dt><dd>Laboratory tests found a 165 mm geocell-confined layer spread load about as well as a 300 mm plain base. Geocells also cut the stress reaching the subgrade by 20 to 50%.</dd></dl>
+   <p class="src">Source: <a href="https://library.ctr.utexas.edu/hostedPDFs/utep/0-6833-1.pdf">TxDOT research report 0-6833-1</a>, citing Pokharel and others, 2009</p>
+  </article>
+ </div>
+</div></section>
+
+<section class="band" id="sustain"><div class="w">
+ <h2>Sustainability</h2>
+ <p class="lead">Geosynthetics replace quarried aggregate, concrete and steel with thin factory-made layers. Less material means fewer truck trips, less embodied carbon and, where cracking or pumping is slowed, longer-lasting roads.</p>
+ <div class="grid">
+  <article class="m sx"><h3>Carbon saved in road construction</h3><p style="margin:0;color:var(--mute);font-size:15px">Per lane-km of road, against the same road built without geosynthetics.</p><table id="sxt"></table><div class="src">Source: <a href="https://sites.utexas.edu/zornberg/files/2025/04/Zornberg_Subramanian_Roodi_Yalcin_Kumar_2024.pdf" rel="noopener">Zornberg and others, 2024, International Journal of Geosynthetics and Ground Engineering</a></div></article>
+  <article class="m sx"><h3>Reinforced soil walls</h3><div class="big" style="font:700 30px/1.1 'Inter Tight',sans-serif;color:var(--hi)">About 80% less CO2</div><p style="margin:0">Against RCC retaining walls: about 0.06 tonnes CO2 per sq m of wall face, against 0.3 for RCC. These are a manufacturer's figures from the Delhi–Mumbai Expressway.</p><div class="src">Source: <a href="https://business-standard.com/content/press-releases-ani/strata-global-makes-strides-in-sustainable-infrastructure-with-major-milestones-on-delhi-mumbai-expressway-124062000425_1.html" rel="noopener">Strata press release, 2024</a></div></article>
+  <article class="m sx"><h3>Life cycle studies</h3><p style="margin:0">A European study compared four systems: filtration, foundation stabilisation, landfill drainage and a retaining wall. The geosynthetic option came out more sustainable on all eight indicators, including climate change.</p><div class="src">Source: <a href="https://www.geosyntheticssociety.org/wp-content/uploads/2022/06/DYK_IGS_LCA_June2022.pdf" rel="noopener">IGS summary of the EAGM study</a></div></article>
+ </div>
+</div></section>
+
+<section class="band alt" id="research"><div class="w">
+ <h2>Research</h2>
+ <p class="lead">People who shaped geosynthetics, and where the research is heading.</p>
+ <h3 style="margin-top:20px">Prominent professors</h3>
+ <div class="grid" id="profs" style="margin-top:12px"></div>
+ <h3 style="margin-top:36px">Research to watch</h3>
+ <ul class="rows" id="rt"></ul>
+</div></section>
+
+<section class="band" id="bodies"><div class="w">
+ <h2>Bodies and events</h2>
+ <p class="lead">The societies and committees that shape geosynthetics practice in India, and the conferences where the industry meets.</p>
+ <div class="two">
+  <div><h3>Bodies and committees</h3><ul class="rows" id="bd"></ul></div>
+  <div><h3>Conferences and events</h3><ul class="rows" id="ev"></ul></div>
+ </div>
+</div></section>
+
+<section class="band alt" id="codes"><div class="w">
+ <h2>Codes and standards</h2>
+ <p class="lead">Indian projects usually specify the IRC guideline and MoRTH Section 700, with BIS product standards for the material and ASTM or ISO methods for the tests.</p>
+ <div class="codes" id="cd"></div>
+</div></section>
+
+<section class="band" id="faq"><div class="w">
+ <h2>Frequently asked questions</h2>
+ <div id="fq"></div>
+</div></section>
+</main>
+
+<footer class="band"><div class="w">
+ <p>Geosynthetics India is an independent directory. We also arrange supply on request. A listing is not an endorsement, and product names belong to their owners. Always confirm product data and design with the supplier for each project.</p>
+ <p id="upd"></p>
+ <h3 style="color:#fff">Guides</h3>
+ <ul><li><a href="/materials/geotextile/">Geotextile</a></li><li><a href="/materials/geogrid/">Geogrid</a></li><li><a href="/materials/asphalt-interlayer-grid/">Asphalt interlayer grid</a></li><li><a href="/materials/geocell/">Geocell</a></li><li><a href="/materials/geomembrane/">Geomembrane</a></li><li><a href="/materials/geosynthetic-clay-liner/">Geosynthetic clay liner (GCL)</a></li><li><a href="/materials/drainage-geocomposite/">Drainage geocomposite</a></li><li><a href="/materials/prefabricated-vertical-drain/">Prefabricated vertical drain (PVD)</a></li><li><a href="/materials/geotube-geobag/">Geotube and geobag</a></li><li><a href="/materials/erosion-control-mat/">Erosion control mat</a></li><li><a href="/materials/gabion/">Gabion</a></li><li><a href="/applications/road-pavements/">Road pavements</a></li><li><a href="/applications/reinforced-soil-walls-slopes/">Reinforced soil walls and slopes</a></li><li><a href="/applications/embankments-soft-soil/">Embankments on soft soil</a></li><li><a href="/applications/landfills-ponds-canal-lining/">Landfills, ponds and canal lining</a></li><li><a href="/applications/erosion-coastal-protection/">Erosion and coastal protection</a></li><li><a href="/suppliers/">Supplier directory</a></li><li><a href="/testing-labs/">Testing labs</a></li><li><a href="/codes-and-standards/">Codes and design methods</a></li></ul>
+ <h3 style="color:#fff">Code sources</h3>
+ <ul>
+  <li><a href="https://law.resource.org/pub/in/bis/irc/irc.gov.in.sp.059.2018.pdf">IRC:SP:59-2019</a></li>
+  <li><a href="https://law.resource.org/pub/in/bis/irc/irc.gov.in.113.2013.pdf">IRC:113-2013</a></li>
+  <li><a href="https://law.resource.org/pub/in/bis/irc/irc.gov.in.sp.102.2014.pdf">IRC:SP:102-2014</a></li>
+  <li><a href="https://www.services.bis.gov.in/php/BIS_2.0/BISBlog/geosynthetics-paving-the-way-for-sustainable-infrastructure/">BIS geosynthetics standards</a></li>
+  <li><a href="https://www.iso.org/standard/88117.html">ISO 10318-1:2026</a></li>
+ </ul>
+</div></footer>
+
+<script>
+{
+/* ===== Edit the site here: update dates, add companies and applicators ===== */
+const UPDATED="22 December 2026";
+const CHECKED="14 December 2026";
+const MAT=["Geotextile","Geogrid","Asphalt grid","Geocell","Geomembrane","GCL","Geocomposite","PVD","Geotube","Erosion mat","Gabion"];
+const COMPANIES=[
+ {n:"Saint-Gobain ADFORS",base:"France group; geogrid and geocomposite plant near Ahmedabad",m:["Geocell","Geotextile","Geomembrane","Geogrid","Geocomposite","Asphalt grid"],brands:"GridFix PP biaxial geogrid, GlasGrid asphalt grid"},
+ {n:"Maccaferri India",base:"Italy group; Gurugram office",m:["Gabion","Geogrid","Geotextile","Erosion mat","Geocomposite","PVD"],brands:"Gabions, reinforced soil and erosion control systems",c:{mail:"info.in@maccaferri.com",web:"https://www.maccaferri.com/in",src:"maccaferri.com/in"}},
+ {n:"Garware Technical Fibres",base:"India; Pune",m:["Geotextile","Geotube","Geocomposite","Erosion mat"],brands:"Woven and nonwoven geotextiles, geotubes, rockfall nets",c:{mail:"sales@garwarefibres.com",web:"https://www.garwarefibres.com/about-us",src:"garwarefibres.com"}},
+ {n:"Flexituff (geosynthetics)",base:"India; Kolkata office",m:["Geotextile","Geogrid","Geocell","Erosion mat"],brands:"Flexicell geocells, geomats, gravity reinforced walls",c:{mail:"geosynthetics@flexituff.com",web:"https://flexituff.com/geosynthetics-projects/",src:"flexituff.com"}},
+ {n:"Tensar (part of CMC)",base:"USA",m:["Geogrid","Asphalt grid"],brands:"InterAx and TriAx geogrids",c:{mail:"tensarinfo-in@cmc.com",web:"https://www.tensarcorp.com/where-to-buy/tensar-india",src:"tensarcorp.com India page"}},
+ {n:"NAUE",base:"Germany",m:["Geogrid","GCL","Geomembrane","Geocomposite","Geotextile"],brands:"Secugrid geogrids, Bentofix GCLs",c:{mail:"info@naue.com",web:"https://www.naue.com/contact/",src:"naue.com; no India office listed"}},
+ {n:"Presto Geosystems",base:"USA",m:["Geocell"],brands:"Geoweb geocells",c:{mail:"info@prestogeo.com",web:"https://prestogeo.com/",src:"prestogeo.com; India distributor via its site"}},
+ {n:"Strata Geosystems",base:"India",m:["Geogrid","Geocell","Geocomposite"],brands:"StrataGrid, StrataWeb"},
+ {n:"TechFab India",base:"India",m:["Geotextile","Geogrid","PVD","Geotube"],brands:"TechGrid, TechGeo"},
+ {n:"Huesker",base:"Germany",m:["Geogrid","Asphalt grid","Geotextile","Geotube"],brands:"Fortrac, Basetrac, HaTelit"},
+ {n:"Solmax (with GSE and TenCate)",base:"Canada",m:["Geomembrane","Geotextile","Geocomposite"],brands:"GSE geomembranes, Mirafi, Geolon"},
+ {n:"Megaplast India",base:"India; Mumbai, plant in Daman",m:["Geomembrane"],brands:"HDPE and LLDPE geomembranes"}
+];
+const APPLICATORS=[
+ {n:"Green Infrastructures Systems Pvt. Ltd. (GISPL)",w:"Design and installation of reinforced soil walls and steep slopes, soil nailing, embankment erosion protection, ground improvement",note:"Named in a Construction Facilitator industry article. Contact not yet checked on the company's own site."}
+];
+const LABS=[
+ {n:"Bombay Textile Research Association (BTRA)",city:"Mumbai (Ghatkopar)",w:"Ministry of Textiles Centre of Excellence for geotextiles. Tests geotextiles, geogrids, geomembranes, geocomposites, GCLs, PVDs and gabions.",web:"https://www.btraindia.com/introduction/",src:"btraindia.com"},
+ {n:"ATIRA",city:"Ahmedabad",w:"Index and performance tests: tensile, puncture, opening size, permeability, UV, creep, pullout, interface friction and in-plane flow, to ASTM and ISO.",web:"https://atira.in/geosynthetics/",src:"atira.in"},
+ {n:"CSIR-Central Road Research Institute (CRRI)",city:"New Delhi",w:"Tensile, tear, puncture, creep, permittivity, transmissivity and opening size, plus pullout and connection strength rigs. Tests are booked through its site.",web:"https://crridom.gov.in/en/node/2570",src:"crridom.gov.in"}
+];
+const BODIES=[
+ {n:"International Geosynthetics Society (IGS)",w:"The worldwide society for geosynthetics. It runs the International Conference on Geosynthetics and the GeoAsia conferences.",web:"https://www.geosyntheticssociety.org/"},
+ {n:"IGS India (CIGSI)",w:"Indian chapter of IGS since 1988, hosted by the Central Board of Irrigation and Power in New Delhi. Runs seminars, workshops and training.",web:"https://cbip.org/cigsi/cigsi.html"},
+ {n:"Indian Roads Congress (IRC)",w:"Issues the road guidelines used for geosynthetics, including IRC:SP:59, IRC:113 and IRC:SP:102.",web:"https://www.irc.nic.in/"},
+ {n:"BIS TXD 30 Geosynthetics Sectional Committee",w:"The Bureau of Indian Standards committee that drafts IS product and test standards for geosynthetics.",web:"https://www.services.bis.gov.in/php/BIS_2.0/bisconnect/dgdashboard/committee_sso/composition/75/2"},
+ {n:"Indian Geotechnical Society",w:"Society of geotechnical engineers in India. Holds the Indian Geotechnical Conference each December.",web:"https://www.igs.org.in/"}
+];
+const EVENTS=[
+ {n:"Indian Geotechnical Conference (IGC 2026)",when:"December 2026; check the IGS events page for the venue and dates",past:false,w:"Annual national conference of the Indian Geotechnical Society, with ground improvement and reinforced soil sessions.",web:"https://www.igs.org.in/event"},
+ {n:"Techtextil India 2027",when:"8 to 10 December 2027, Mumbai",past:false,w:"Trade fair for technical textiles and nonwovens, with an industry conference.",web:"https://techtextil-india.in.messefrankfurt.com/mumbai/en.html"},
+ {n:"GeoAsia9, 9th Asian Regional Conference on Geosynthetics",when:"13 to 16 November 2029, Ahmedabad",past:false,w:"Hosted by IGS India at the Mahatma Mandir Convention and Exhibition Centre.",web:"https://members.geosyntheticssociety.org/news/events-news/24/24-IGS-India-To-Host-GeoAsia"},
+ {n:"IGS India workshops and seminars",when:"Through the year",past:false,w:"Short courses with partners such as CSIR-CRRI and the IITs, on pavements, walls, coastal protection and carbon footprint.",web:"https://cbip.org/cigsi/activities.html"},
+ {n:"85th IRC Annual Session",when:"Held 19 to 22 November 2026, Hyderabad",past:true,w:"The Indian Roads Congress meets every year, usually in November. The next session's dates are not announced yet.",web:"https://www.irc.nic.in/"},
+ {n:"13th International Conference on Geosynthetics (13ICG)",when:"Held 13 to 17 September 2026, Montreal",past:true,w:"The IGS world conference, held every four years.",web:"https://www.13icg-montreal.org/"}
+];
+/* ===== YOUR ENQUIRY DETAILS: fill these in =====
+   ENQUIRY_WHATSAPP: the WhatsApp number that gets enquiries. Country code and number, digits only, e.g. "91" followed by the 10-digit mobile.
+   ENQUIRY_EMAIL: the email address that gets enquiries.
+   Both are empty for now, so the Send buttons and the callback form stay switched off until you fill them in.
+   The same number and email also switch on the "Request a callback" form. */
+const ENQUIRY_WHATSAPP="";
+const ENQUIRY_EMAIL="";
+/* DELIVERY_DAYS: usual delivery time in days for each material, counted from the order date.
+   Write a range like "7-10" or a single number like "12". Leave "" where you have no figure;
+   the form then says "We will confirm the delivery date with your quote." */
+const DELIVERY_DAYS={
+ "Geotextile":"",
+ "Geogrid":"",
+ "Asphalt grid":"",
+ "Geocell":"",
+ "Geomembrane":"",
+ "GCL":"",
+ "Geocomposite":"",
+ "PVD":"",
+ "Geotube":"",
+ "Erosion mat":"",
+ "Gabion":""
+};
+/* ===== End of your enquiry details ===== */
+const CALLBACK_EMAIL=ENQUIRY_EMAIL;
+const CALLBACK_WHATSAPP=ENQUIRY_WHATSAPP;
+const SLIDES=[
+ {tag:"Project",h:"102.8 m reinforced earth structure at Tindharia",p:"Landslide restoration on NH-110 on the Siliguri–Darjeeling road, built with polyester geostrap reinforcement. The builder calls it the world's tallest Reinforced Earth structure.",web:"https://indianinfrastructure.com/2021/05/17/terre-armee-indias-engineering-and-sustainable-technology-builds-the-worlds-tallest-reinforced-earth-structure/",src:"Indian Infrastructure"},
+ {tag:"Project",h:"Delhi–Mumbai Expressway",p:"About 2 million sq m of uniaxial geogrid for reinforced soil walls and about 1.8 million sq m of geocells for slope protection, by one supplier's account.",web:"https://business-standard.com/content/press-releases-ani/strata-global-makes-strides-in-sustainable-infrastructure-with-major-milestones-on-delhi-mumbai-expressway-124062000425_1.html",src:"Strata press release"},
+ {tag:"Project",h:"Sanriku Railway rebuilt after the 2011 tsunami",p:"Japan replaced washed-away bridges and viaducts with geosynthetic-reinforced soil embankments and GRS integral bridges, designed to resist both earthquake and tsunami.",web:"https://www.jstage.jst.go.jp/article/journalofjsce/5/1/5_10/_article/-char/en",src:"Shindo and Tatsuoka, Journal of JSCE, 2017"},
+ {tag:"News",h:"IGS award for Prof Madhavi Latha, IISc",p:"Presented at 13ICG in Montreal on 15 September 2026 for inventing the Geocell Anchor Cage.",web:"https://www.iisc.ac.in/events/prof-madhavi-latha-receives-international-geosynthetics-society-award/",src:"IISc"},
+ {tag:"Sample slot",ph:true,h:"LinkedIn post",p:"This slot is a placeholder for a LinkedIn post about geosynthetics. Add the post's link and a one-line summary here."},
+ {tag:"Sample slot",ph:true,h:"LinkedIn post",p:"This slot is a placeholder for a second LinkedIn post. Add the post's link and a one-line summary here."}
+];
+const PROFS=[
+ {n:"Prof J.P. Giroud",w:"Engineering consultant, France and USA",c:"Coined the terms geotextile and geomembrane, and co-developed the Giroud–Han method for unpaved roads used across the world.",q:"Geosynthetics are therefore here to stay.",qs:"Giroud, 2000, Eurogeo 2 lecture",web:"https://giroud.geoengineer.org/interviews-and-citations/excerpts",src:"giroud.geoengineer.org"},
+ {n:"Prof Robert M. Koerner",w:"Drexel University, USA",c:"Founded the Geosynthetic Research Institute in 1986, now the Geosynthetic Institute, and wrote Designing with Geosynthetics, now in its sixth edition.",web:"https://geosyntheticsmagazine.com/2020/02/01/in-memoriam-robert-m-koerner/",src:"Geosynthetics magazine"},
+ {n:"Prof G. Venkatappa Rao",w:"IIT Delhi, 1975 to 2007",c:"Set up India's first geosynthetic engineering laboratory at IIT Delhi, led IGS India for two terms, and championed jute and coir geotextiles.",web:"https://igrip.iitgn.ac.in/wp-content/uploads/2019/08/g-v-rao-bio.pdf",src:"IIT Gandhinagar profile"},
+ {n:"Prof Madhavi Latha",w:"Indian Institute of Science, Bengaluru",c:"Invented the Geocell Anchor Cage, which won an IGS award in 2026.",web:"https://www.iisc.ac.in/events/prof-madhavi-latha-receives-international-geosynthetics-society-award/",src:"IISc"},
+ {n:"Prof Jorge Zornberg",w:"University of Texas at Austin, USA",c:"Led a 2024 study that put numbers on the carbon saved by geosynthetics in roads, from 12% to 50% depending on the use.",web:"https://sites.utexas.edu/zornberg/files/2025/04/Zornberg_Subramanian_Roodi_Yalcin_Kumar_2024.pdf",src:"Zornberg and others, 2024"}
+];
+const TRENDS=[
+ {n:"Climate resilience",w:"How geosynthetics cope with floods, drought, freeze-thaw, expansive soils and thawing permafrost.",web:"https://geosyntheticsmagazine.com/2026/08/26/ongoing-research-in-geosynthetics-is-vital-for-modern-infrastructure/"},
+ {n:"Recycled and bio-based polymers",w:"Strength, durability and long-term behaviour of geosynthetics made from recycled plastics and bio-based material.",web:"https://geosyntheticsmagazine.com/2026/08/26/ongoing-research-in-geosynthetics-is-vital-for-modern-infrastructure/"},
+ {n:"Smart, sensor-enabled geosynthetics",w:"Fibre-optic, conductive and MEMS sensors built into the material to monitor strain, moisture and movement.",web:"https://mdpi.com/2071-1050/15/12/9258"},
+ {n:"Carbon footprint and life cycle assessment",w:"Putting embodied carbon into highway design. IGS India and CSIR-CRRI held a national workshop on this in December 2025.",web:"https://crridom.gov.in/en/node/2513"}
+];
+const CONSULTANTS=[
+ {n:"Sample Pavement Design Consultant",city:"Sample city",m:["Geogrid","Asphalt grid","Geocell"],w:"Geosynthetic-reinforced flexible pavements to IRC:SP:59, base reduction and overlay crack control."},
+ {n:"Sample Ground Improvement Consultant",city:"Sample city",m:["PVD","Geotextile","Geogrid"],w:"PVD spacing and staged construction for embankments on soft clay to IRC:113, with settlement monitoring plans."},
+ {n:"Sample RE Wall Consultant",city:"Sample city",m:["Geogrid","Geocomposite"],w:"Reinforced soil walls and steep slopes to IRC:SP:102 and FHWA, external and internal stability with drainage details."}
+];
+const SAVE_CO2=[["Stabilising soft subgrades","45.9%"],["Reducing moisture in structural layers","50.1%"],["Reducing layer intermixing","38.1%"],["Slowing reflective cracking in overlays","32.4%"],["Expansive clay subgrades","23.9%"],["Stabilising aggregate layers","11.6%"]];
+/* ===== CASE STUDIES: one per material. k = material, t = project, pl = place, big = headline figure,
+   a = problem, b = what was used, c = result, by = who reported it, s = sources [name, link].
+   Add photo:{src:"img/file.jpg",alt:"what it shows",by:"photographer",lic:"licence or permission"} to show a project photo. ===== */
+const CASES=[
+ {k:"Geotextile",t:"Navi Mumbai Coastal Road",pl:"Maharashtra",big:"800 kN/m geotextile",a:"An embankment about 4.5 m high had to cross soft clay up to 9 m deep. About 1.7 m of settlement was expected, and 90% of it would have taken about 20 years.",b:"High-strength woven polyester geotextile over a drainage blanket, with vertical drains at 1 m spacing.",c:"The soil consolidated within the planned time, and the embankment showed no signs of distress.",by:"Supplier's account",s:[["Solmax case study","https://solmax.com/au/en/case-studies/enhancing-embankment-stability-on-soft-soil-for-navi-mumbai-coastal-road"]]},
+ {k:"Geogrid",t:"Pakyong Airport",pl:"Sikkim",big:"Slopes up to 74 m high",a:"The runway sits on a steep Himalayan hillside with heavy rain and high earthquake risk, so the valley side had to be built up.",b:"Reinforced soil slopes with high-strength geogrid at 1.6 to 2 m centres, with gabion-type and planted facing units.",c:"Ground Engineering magazine named it International Project of the Year in 2012. The airport opened in 2018.",by:"Trade press",s:[["GeoPrac","https://geoprac.net/2012/07/maccaferri-wins-international-ground-engineering-award/"],["Geosynthetica","https://geosynthetica.com/?p=32986"]]},
+ {k:"Asphalt grid",t:"Chennai–Bengaluru Highway",pl:"Vellore and Tirupattur districts, Tamil Nadu",big:"3.2 km NHAI trial",a:"Stretches of the highway between Walajah and Krishnagiri had cracked, and old cracks tend to come back through a new surface.",b:"A glass-fibre grid about 0.25 mm thick over the cracked stretches, covered with a fresh 40 mm bitumen layer.",c:"Still a trial. In July 2025 NHAI said it would monitor the road for one to two years before wider use. No results had been reported at that time.",by:"News report",s:[["Construction World","https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/nhai-trials-glasgrid-tech-to-strengthen-chennai-bengaluru-highway/76621"]]},
+ {k:"Geocell",t:"Major District Road 31",pl:"Sinnar, Nashik, Maharashtra",big:"Built on CBR 2.8% soil",a:"Black cotton soil here swells in the monsoon and shrinks when dry, with a wet CBR of only 2.8%. The road was planned for 5 million standard axles.",b:"Geocell panels over a sand layer, filled with granular sub-base and compacted with a 25 mm cover.",c:"The supplier reports a smoother ride and savings in material, time and maintenance, but gives no figures.",by:"Supplier's account",s:[["Roads & Bridges, 2017","https://www.roadsbridges.com/asphalt/erosion-control-and-soil-stabilization/article/10707628/strata-systems-inc-rebuilding-a-major-road-in-india-with-a-geocell-flexible-pavement"]]},
+ {k:"Geomembrane",t:"Kadamparai Dam",pl:"Tamil Nadu",big:"Leakage cut from 30,000 to 100 litres a minute",a:"This 67 m high masonry dam leaked heavily, and its power station could not use the full reservoir. The owner put the leakage at about 30,000 litres a minute.",b:"17,300 sq m of 2.5 mm PVC geomembrane, bonded to a geotextile and fixed to the upstream face in 16 weeks.",c:"Leakage fell to about 100 litres a minute and was still near that level in 2018–19. The reservoir can be filled fully again.",by:"Conference paper",s:[["ICOLD symposium paper, CBIP","https://cbip.org/ISRM-2022/ICOLD2021/Data/Themes/4-Advances%20in%20the%20Rehabilitation%20of%20Dams%20and%20Appurtenant%20Works/4-87%20INCOLD%202020.pdf"]]},
+ {k:"GCL",t:"Hindustan Zinc slurry pond",pl:"Visakhapatnam, Andhra Pradesh",big:"55,705 sq m pond closed",a:"An industrial slurry pond had to be closed, but the slurry surface was too soft to build on.",b:"Woven geotextile to stabilise the surface, then a cover of 6 mm GCL, 1.5 mm HDPE geomembrane, a drainage geocomposite and 600 mm of planted soil.",c:"Closed in 2015. The authors say the pond worked smoothly in service. They give no monitoring figures.",by:"Conference paper",s:[["11th International Conference on Geosynthetics, 2018","https://library.geosyntheticssociety.org/wp-content/uploads/resources/proceedings/122021/CS1-07.pdf"]]},
+ {k:"Geocomposite",t:"Surat Metro, Dream City depot",pl:"Gujarat",big:"600 mm stone layer replaced",a:"The specification asked for a 600 mm drainage layer, but boulders were hard to get because of urban growth and environmental limits.",b:"An RDSO-compliant drainage geocomposite in place of the usual filter stone.",c:"The job no longer needed boulders, which had put its time and cost at risk.",by:"Supplier's account",s:[["Maccaferri India, 2025","https://www.maccaferri.com/in/news/drainage-management-using-macdrain-at-surat-metro-line-india/"]]},
+ {k:"PVD",t:"JNPT Terminal 4",pl:"Navi Mumbai, Maharashtra",big:"95% consolidation in 75 to 120 days",a:"About 100 hectares had to be reclaimed from the sea for a container yard, over 4 to 22 m of very soft marine clay.",b:"Vertical drains in a triangular pattern at 1.0 m and 1.2 m spacing, with fill added in stages as a preload.",c:"The paper gives 1.0 to 2.5 m of settlement. The 75 to 120 days is for drains at 1.0 m spacing.",by:"Conference paper",s:[["Indian Geotechnical Conference 2020 keynote","https://igs.org.in/storage/conference-sub-section/Keynote14-150523060903.pdf"]]},
+ {k:"Geotube",t:"Pentha sea wall",pl:"Kendrapara, Odisha",big:"505 m sea wall",a:"The sea overran the old embankment and threatened Pentha village and the farmland behind it.",b:"A sea wall with three tiers of geotextile tubes as its core, along with gabion boxes. IIT Madras was the design consultant.",c:"Completed in 2016. Cyclone Montha later damaged part of it, and gabion repairs were ordered. Officials say the wall still holds against the waves.",by:"News reports",s:[["India Education Diary","https://indiaeducationdiary.in/?p=37483"],["The Statesman","https://www.thestatesman.com/india/portions-of-geo-synthetic-sea-wall-in-odisha-damaged-by-advancing-sea-1503506256.html"]]},
+ {k:"Erosion mat",t:"Iron ore mine dump slopes",pl:"Maharashtra",big:"21 plant species, studied for 12 years",a:"Slopes of loose mine waste erode easily and are hard to plant.",b:"Biodegradable jute geotextile on the slopes, planted with 21 species including acacia, casuarina and fruit trees.",c:"The study reports a moderate rise in plant diversity. The jute breaks down in one to two years while it supports the new plants.",by:"Published study",s:[["International Journal of Phytoremediation, 2025","https://pubmed.ncbi.nlm.nih.gov/40375497/"]]},
+ {k:"Gabion",t:"Vennar river bank",pl:"Thanjavur, Tamil Nadu",big:"500 m on each bank",a:"The Public Works Department had to protect the river bank and stop erosion of the river bed.",b:"A gabion wall 4.5 m high, with a mattress apron 0.3 m thick and 4 m wide to guard against scour.",c:"The work was built along 500 m on each bank. The supplier gives no later monitoring figures.",by:"Supplier's account",s:[["Maccaferri India","https://www.maccaferri.com/in/success-stories/bank-protection-for-vennar-river/"]]}
+];
+/* ===== PRODUCT PHOTOS: shown at the top of each material card. Use your own photos or ones you have permission for.
+   Example: "Geogrid":{src:"img/geogrid.jpg",alt:"PP biaxial geogrid being rolled out on a road base",by:"Photographer",lic:"licence or permission"} ===== */
+const PHOTOS={};
+/* ===== End of editable data ===== */
+const F=["Separation","Filtration","Drainage","Reinforcement","Containment","Protection","Erosion control"];
+const M=[
+ {n:"Geotextile",f:[0,1,2,5],p:"Woven PP or PET tapes; needle-punched nonwoven PP or PET",u:"Separation under roads and rail, filters around drains, basal stabilisation, liner protection, geobags",t:"ASTM D4595, D4632, D4751, D4491; ISO 10319, 12236; IS 13162",k:"Geotextile"},
+ {n:"Geogrid",f:[3],p:"PP biaxial, HDPE uniaxial, coated PET or triaxial",u:"Base reinforcement, reinforced soil walls and slopes, basal embankments, working platforms",t:"ASTM D6637, ISO 10319, creep to ISO 13431; IS 17371, IS 17373",k:"Geogrid"},
+ {n:"Asphalt interlayer grid",f:[3,5],p:"Glass fibre or PET grid, often with a bonded fleece",u:"Slowing reflective cracking in overlays and new asphalt",t:"Tensile at low strain, bond to tack coat",k:"Asphalt grid"},
+ {n:"Geocell",f:[3,6],p:"Perforated, textured HDPE strips welded into a honeycomb",u:"Load support over weak subgrade, industrial yards, slope and channel erosion cover",t:"Strip tensile and seam peel strength; IS 17483 Parts 1 and 2",k:"Geocell"},
+ {n:"Geomembrane",f:[4],p:"HDPE, LLDPE, PVC or bituminous sheet, welded on site",u:"Ponds, reservoirs, canals, effluent lagoons, landfill liners and caps",t:"ASTM D6693 tensile, D5199 thickness, D5397 stress crack",k:"Geomembrane"},
+ {n:"Geosynthetic clay liner",f:[4],p:"Sodium bentonite between two geotextiles",u:"Composite liners under geomembranes, landfill caps, secondary containment",t:"Swell index, fluid loss, peel strength",k:"GCL"},
+ {n:"Drainage geocomposite",f:[2,1],p:"HDPE geonet or cuspated core with nonwoven geotextile filter",u:"Drainage blankets over soft soil, wall backdrains, landfill drainage layers",t:"In-plane flow under load, ASTM D4716 and ISO 12958",k:"Geocomposite"},
+ {n:"Prefabricated vertical drain",f:[2],p:"Grooved PP core in a nonwoven sleeve",u:"Speeding up consolidation of soft clay under embankments and ports",t:"Discharge capacity, filter opening size",k:"PVD"},
+ {n:"Geotube and geobag",f:[6,5],p:"High-strength woven PP or PET, filled with sand or slurry",u:"Coastal and river bank protection, breakwaters, sludge dewatering",t:"Seam strength, wide-width tensile, UV resistance",k:"Geotube"},
+ {n:"Erosion control mat",f:[6],p:"Jute, coir or polymer 3D mats; turf reinforcement mats",u:"Holding seed and topsoil on cut slopes until vegetation takes",t:"Mass per unit area, open area, tensile",k:"Erosion mat"},
+ {n:"Gabion",f:[3,6],p:"Double-twisted coated steel wire mesh filled with stone",u:"Retaining walls, river training, scour protection, often paired with geotextile filters",t:"Wire coating and mesh tensile",k:"Gabion"}
+];
+const K=[
+ {h:"India: IRC and MoRTH",l:[["IRC:SP:59-2019","Geosynthetics in road pavements and associated works"],["IRC:113-2013","Geosynthetic reinforced embankments on weak foundations"],["IRC:SP:102-2014","Design and construction of reinforced soil walls"],["MoRTH Section 700","Geosynthetics in the Specifications for Road and Bridge Works"]]},
+ {h:"India: BIS product standards",l:[["IS 17371:2020","Geogrids for flexible pavements"],["IS 17372:2020","Geostrips for reinforced retaining structures"],["IS 17373:2020","Geogrids for reinforced soil retaining structures"],["IS 17483 Parts 1 and 2","HDPE geocells for load bearing and slope erosion protection"],["IS 13162 series","Methods of test for geotextiles"]]},
+ {h:"USA: FHWA, AASHTO, ASTM",l:[["FHWA-NHI-07-092","Geosynthetic design and construction guidelines"],["FHWA-NHI-10-024 and 025","MSE walls and reinforced soil slopes, Volumes I and II"],["AASHTO M 288","Geotextile specification with survivability classes"],["ASTM D4595, D4632, D6637","Tensile tests for geotextiles and geogrids"]]},
+ {h:"International and Europe",l:[["ISO 10318-1:2026","Geosynthetics vocabulary"],["ISO 10319, 12236, 12956, 11058","Tensile, puncture, opening size, permeability"],["ISO/TR 20432","Long-term strength of reinforcement"],["BS 8006-1","Code of practice for reinforced soils and fills"]]}
+];
+const D=[
+ {h:"Filtration and drainage",p:"Retention, permeability and clogging checks: the opening size must hold back the fines while passing water freely.",e:["O95 ≤ B × D85","k_geotextile ≥ 10 × k_soil"]},
+ {h:"Separation and survivability",p:"Pick the AASHTO M 288 class from subgrade strength and construction loading, then check grab strength, puncture and tear."},
+ {h:"Unpaved roads and platforms",p:"The Giroud and Han method gives aggregate thickness with and without geogrid from subgrade CBR, wheel load and allowable rut depth."},
+ {h:"Paved roads",p:"IRC:SP:59-2019 credits the geogrid through a layer coefficient ratio or a modulus improvement factor on the base layer, using values from trials on the actual product.",e:["SN = a1·D1 + a2·D2·LCR + a3·D3"]},
+ {h:"Reinforced walls and slopes",p:"Check external stability (sliding, overturning, bearing) and internal stability (rupture and pullout) layer by layer, as in FHWA-NHI-10-024 and IRC:SP:102-2014.",e:["T_allow = T_ult / (RF_cr × RF_id × RF_d)"]},
+ {h:"Embankments on soft soil",p:"IRC:113-2013 and BS 8006-1 cover basal reinforcement against rotational failure, lateral sliding and excess strain, often with vertical drains and staged filling."},
+ {h:"Landfill and pond liners",p:"Design the composite liner, the protection geotextile against puncture by drainage stone, and interface shear on side slopes."}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const safe=u=>/^https:\/\//.test(u)?esc(u):'';
+/* case studies and photos */
+const cid=k=>'case-'+k.toLowerCase().replace(/\s+/g,'-');
+const pic=p=>p&&p.src?`<figure class="pic"><img src="${esc(p.src)}" alt="${esc(p.alt||'')}" loading="lazy">${p.by||p.lic?`<figcaption>Photo: ${esc([p.by,p.lic].filter(Boolean).join(', '))}</figcaption>`:''}</figure>`:'';
+const caseOf=k=>{const c=CASES.find(x=>x.k===k);return c?`<dt>Real project</dt><dd><a href="#${cid(k)}">${esc(c.t)}</a></dd>`:''};
+document.getElementById('csg').innerHTML=CASES.map(c=>`<article class="cs" id="${cid(c.k)}">${pic(c.photo)}<div class="in"><div class="tg"><span>${esc(c.k)}</span></div><div class="big">${esc(c.big)}</div><h3>${esc(c.t)}</h3><div class="pl">${esc(c.pl)}</div><dl><dt>Problem</dt><dd>${esc(c.a)}</dd><dt>Used</dt><dd>${esc(c.b)}</dd><dt>Result</dt><dd>${esc(c.c)}</dd></dl><div class="src"><b>${esc(c.by)}.</b> Source: ${c.s.map(x=>`<a href="${safe(x[1])}" rel="noopener">${esc(x[0])}</a>`).join(', ')}</div><a class="qt" href="#buy" data-quote="${esc(c.k)}">Get a quote</a></div></article>`).join('');
+let mat="All",q="";
+try{const s=localStorage.getItem('gsiMat');if(s)mat=s}catch(e){}
+const figs=document.getElementById('figs');
+figs.innerHTML=`<div><b>${M.length}</b>materials</div><div><b>${COMPANIES.length}</b>manufacturers</div><div><b>${COMPANIES.filter(c=>c.c).length}</b>with checked contacts</div><div><b>${LABS.length}</b>testing labs</div>`;
+document.getElementById('mats').innerHTML=M.map(m=>`<article class="m">${pic(PHOTOS[m.k])}<h3>${esc(m.n)}</h3><div class="tg">${m.f.map(x=>`<span>${F[x]}</span>`).join('')}</div><dl><dt>Made of</dt><dd>${esc(m.p)}</dd><dt>Used for</dt><dd>${esc(m.u)}</dd><dt>Key tests</dt><dd>${esc(m.t)}</dd><dt>Suppliers</dt><dd><a href="#makers" data-mat="${esc(m.k)}">${COMPANIES.filter(c=>c.m.includes(m.k)).length} listed</a></dd>${caseOf(m.k)}</dl><a class="qt" href="#buy" data-quote="${esc(m.k)}">Get a quote</a></article>`).join('');
+const chips=document.getElementById('chips');
+chips.innerHTML=["All",...MAT].map((x,i)=>`<button type="button" id="c${i}" data-m="${esc(x)}">${esc(x)}</button>`).join('');
+const card=c=>{const k=c.c;const mail=k&&k.mail?`mailto:${encodeURIComponent(k.mail).replace(/%40/g,'@')}?subject=${encodeURIComponent('Enquiry from Geosynthetics India')}`:'';return `<article class="li"><div><h3>${esc(c.n)}${k?'<span class="ok">Verified contact</span>':''}</h3><div class="city">${esc(c.base)}</div><div class="tg" style="margin-top:10px">${c.m.map(x=>`<span>${esc(x)}</span>`).join('')}</div><div class="pr"><b>Products:</b> ${esc(c.brands)}</div>${k?`<div class="src">Contact from ${esc(k.src)}, checked ${esc(CHECKED)}</div>`:''}</div><div class="acts">${mail?`<a class="pri" href="${esc(mail)}">Send enquiry</a>`:''}${k&&k.web?`<a class="${mail?'sec':'pri'}" href="${safe(k.web)}" rel="noopener">Contact supplier</a>`:''}${k?'':'<span class="none">Contact not yet confirmed on the company\'s own site</span>'}</div></article>`};
+const draw=()=>{
+ chips.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===mat));
+ const t=q.trim().toLowerCase();
+ const list=COMPANIES.filter(c=>(mat==="All"||c.m.includes(mat))&&(!t||(c.n+' '+c.m.join(' ')+' '+c.brands).toLowerCase().includes(t)));
+ document.getElementById('cnt').textContent=`Showing ${list.length} of ${COMPANIES.length} suppliers`+(mat==='All'?'':` for ${mat}`);
+ document.getElementById('cos').innerHTML=list.length?list.map(card).join(''):`<p class="empty">No company matches yet. Try another material or clear the search.</p>`;
+};
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mat=b.dataset.m;try{localStorage.setItem('gsiMat',mat)}catch(e){}draw()});
+document.getElementById('mats').addEventListener('click',e=>{const a=e.target.closest('a[data-mat]');if(a){mat=a.dataset.mat;q='';document.getElementById('q').value='';draw()}});
+const qi=document.getElementById('q');
+qi.addEventListener('input',()=>{q=qi.value;mat="All";draw()});
+document.getElementById('sf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('makers').scrollIntoView()});
+draw();
+document.getElementById('aps').innerHTML=APPLICATORS.map(a=>`<article class="m" style="margin-top:12px"><h3>${esc(a.n)}</h3><p style="margin:0">${esc(a.w)}</p><p class="note" style="margin:0">${esc(a.note)}</p></article>`).join('');
+document.getElementById('lb').innerHTML=LABS.map(l=>`<article class="m"><h3>${esc(l.n)}</h3><div style="color:var(--mute);font-size:15px">${esc(l.city)}</div><p style="margin:0">${esc(l.w)}</p><div class="acts" style="flex-direction:row;min-width:0;margin-top:auto"><a class="sec" href="${safe(l.web)}" rel="noopener">Lab's testing page</a></div></article>`).join('');
+const row=x=>`<li><b><a href="${safe(x.web)}" rel="noopener">${esc(x.n)}</a></b>${x.when?`<span class="meta${x.past?' past':''}">${esc(x.when)}</span>`:''}<p>${esc(x.w)}</p></li>`;
+document.getElementById('bd').innerHTML=BODIES.map(row).join('');
+document.getElementById('ev').innerHTML=EVENTS.map(row).join('');
+document.getElementById('cd').innerHTML=K.map(g=>`<div><h3>${esc(g.h)}</h3><ul>${g.l.map(x=>`<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span></li>`).join('')}</ul></div>`).join('');
+document.getElementById('ds').innerHTML=D.map(d=>`<div class="d"><h3>${esc(d.h)}</h3><div><p>${esc(d.p)}</p>${(d.e||[]).map(x=>`<div class="eq">${esc(x)}</div>`).join(' ')}</div></div>`).join('');
+/* function matrix */
+document.getElementById('mx').innerHTML=`<thead><tr><th scope="col">Material</th>${F.map(f=>`<th scope="col">${esc(f)}</th>`).join('')}</tr></thead><tbody>${M.map(m=>`<tr><th scope="row" style="font-weight:600">${esc(m.n)}</th>${F.map((f,i)=>{const at=m.f.indexOf(i);return `<td>${at===0?'<span class="y" aria-label="Main function">●</span>':at>0?'<span class="s" aria-label="Also used for">○</span>':'<span aria-label="Not used">·</span>'}</td>`}).join('')}</tr>`).join('')}</tbody><caption>● main function &nbsp; ○ also used for</caption>`;
+/* carousel */
+{const car=document.getElementById('car'),dots=document.getElementById('dots');let i=0,timer=null;const red=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+car.innerHTML=SLIDES.map((x,k)=>`<div class="sl" role="group" aria-roledescription="slide" aria-label="${k+1} of ${SLIDES.length}"><span class="tag${x.ph?' ph':''}">${esc(x.tag)}</span><h3>${esc(x.h)}</h3><p>${esc(x.p)}</p>${x.web?`<p><a href="${safe(x.web)}" rel="noopener">Read more</a> <span style="opacity:.8">· ${esc(x.src)}</span></p>`:''}</div>`).join('');
+dots.innerHTML=SLIDES.map((x,k)=>`<button type="button" aria-label="Show slide ${k+1}">${k+1}</button>`).join('');
+const sls=car.querySelectorAll('.sl'),db=dots.querySelectorAll('button');
+const show=k=>{i=(k+SLIDES.length)%SLIDES.length;sls.forEach((e,n)=>e.classList.toggle('on',n===i));db.forEach((e,n)=>e.setAttribute('aria-current',n===i))};
+const play=document.getElementById('play');
+const start=()=>{stop();timer=setInterval(()=>show(i+1),6000);play.textContent='Pause';play.setAttribute('aria-label','Pause slides')};
+const stop=()=>{if(timer)clearInterval(timer);timer=null;play.textContent='Play';play.setAttribute('aria-label','Play slides')};
+document.getElementById('prev').addEventListener('click',()=>{show(i-1);stop()});
+document.getElementById('next').addEventListener('click',()=>{show(i+1);stop()});
+dots.addEventListener('click',e=>{const b=e.target.closest('button');if(b){show([...db].indexOf(b));stop()}});
+play.addEventListener('click',()=>timer?stop():start());
+car.addEventListener('mouseenter',()=>{if(timer){clearInterval(timer);timer='h'}});
+car.addEventListener('mouseleave',()=>{if(timer==='h')start()});
+show(0);if(!red)start();else stop();}
+/* research, sustainability, consultants */
+document.getElementById('profs').innerHTML=PROFS.map(x=>`<article class="m prof"><h3>${esc(x.n)}</h3><div style="color:var(--mute);font-size:15px">${esc(x.w)}</div><p style="margin:0">${esc(x.c)}</p>${x.q?`<blockquote>“${esc(x.q)}”<div style="font-style:normal;font-size:13px;color:var(--mute);margin-top:4px">${esc(x.qs)}</div></blockquote>`:''}<div class="src">Source: <a href="${safe(x.web)}" rel="noopener">${esc(x.src)}</a></div></article>`).join('');
+document.getElementById('rt').innerHTML=TRENDS.map(x=>`<li><b><a href="${safe(x.web)}" rel="noopener">${esc(x.n)}</a></b><p>${esc(x.w)}</p></li>`).join('');
+document.getElementById('sxt').innerHTML=`<tbody>${SAVE_CO2.map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${esc(r[1])}</td></tr>`).join('')}</tbody>`;
+document.getElementById('cons').innerHTML=CONSULTANTS.map(x=>`<article class="m"><span class="samp">Sample listing</span><h3>${esc(x.n)}</h3><div style="color:var(--mute);font-size:15px">${esc(x.city)}</div><div class="tg">${x.m.map(t=>`<span>${esc(t)}</span>`).join('')}</div><p style="margin:0">${esc(x.w)}</p></article>`).join('')+`<article class="m"><h3>Are you a geosynthetics designer?</h3><p style="margin:0">Consultants who design pavements, PVD schemes or RE walls can be listed free. Send your firm's name, city, the designs you do and your website's contact page.</p></article>`;
+/* callback form */
+{const f=document.getElementById('cbf'),msg=document.getElementById('cbmsg'),btn=document.getElementById('cbbtn');
+document.getElementById('cbmat').innerHTML=['Not sure yet',...MAT].map(x=>`<option>${esc(x)}</option>`).join('');
+const ready=CALLBACK_EMAIL||CALLBACK_WHATSAPP;
+if(!ready){btn.disabled=true;msg.textContent='Callback requests open soon.'}
+f.addEventListener('submit',e=>{e.preventDefault();if(!ready)return;const d=Object.fromEntries(new FormData(f));
+ if(!String(d.name||'').trim()||!/^[+\d][\d\s-]{7,}$/.test(String(d.phone||'').trim())){msg.textContent='Please add your name and a phone number.';return}
+ const body=`Callback request from Geosynthetics India\nName: ${d.name}\nPhone: ${d.phone}\nCity: ${d.city||''}\nMaterial: ${d.mat||''}\nProject and quantity: ${d.qty||''}\nNotes: ${d.msg||''}`;
+ const url=CALLBACK_WHATSAPP?`https://wa.me/${String(CALLBACK_WHATSAPP).replace(/\D/g,'')}?text=${encodeURIComponent(body)}`:`mailto:${CALLBACK_EMAIL}?subject=${encodeURIComponent('Callback request: '+(d.mat||''))}&body=${encodeURIComponent(body)}`;
+ const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.hidden=true;document.body.appendChild(a);a.click();a.remove();
+ msg.innerHTML=(CALLBACK_WHATSAPP?'WhatsApp should open in a new tab with your request written out. It reaches us only when you press send there. ':'Your email app should open with your request written out. It reaches us only when you press send there. ')+`If nothing opened, <a href="${esc(url)}" target="_blank" rel="noopener">tap here to open ${CALLBACK_WHATSAPP?'WhatsApp':'your email app'}</a>.`});}
+/* buy geosynthetics enquiry form */
+document.querySelectorAll('#bqf [name]:not([id]),#cbf [name]:not([id])').forEach((e,k)=>{e.id='f-'+e.form.id+'-'+e.name+(e.type==='checkbox'?'-'+k:'')});
+{const f=document.getElementById('bqf'),sel=document.getElementById('bqmat'),eta=document.getElementById('bqeta'),msg=document.getElementById('bqmsg'),out=document.getElementById('bqout');
+const NS='Not sure, please suggest';
+sel.innerHTML='<option value="">Choose a material</option>'+[...MAT,NS].map(x=>`<option>${esc(x)}</option>`).join('');
+const pad=n=>String(n).padStart(2,'0');
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const fmt=d=>d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+document.getElementById('bqneed').min=iso(today());
+const days=m=>{const v=String((DELIVERY_DAYS||{})[m]||'').trim();let x=v.match(/^(\d+)\s*(?:-|to|–)\s*(\d+)$/);if(x){const a=+x[1],b=+x[2];return a<=b?[a,b]:[b,a]}x=v.match(/^(\d+)$/);return x?[+x[1],+x[1]]:null};
+const range=m=>{const r=days(m);if(!r)return '';const a=today(),b=today();a.setDate(a.getDate()+r[0]);b.setDate(b.getDate()+r[1]);return r[0]===r[1]?fmt(a):`${fmt(a)} to ${fmt(b)}`};
+const showEta=()=>{const m=sel.value;if(!m){eta.innerHTML='';return}const r=m===NS?'':range(m);eta.innerHTML=r?`If you order today, expected delivery: <b>${esc(r)}</b>. This is an estimate; we confirm it with your quote.`:'We will confirm the delivery date with your quote.'};
+sel.addEventListener('change',showEta);
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-quote]');if(!a)return;sel.value=a.dataset.quote;showEta();clr(sel);setTimeout(()=>sel.focus({preventScroll:true}),50)});
+/* files: the page keeps the names only; nothing is uploaded */
+const OK=/\.(pdf|xlsx?|docx?|jpe?g|png)$/i;let files=[];
+const fi=document.getElementById('bqfile'),fl=document.getElementById('bqfl'),fe=document.getElementById('e-file'),fw=document.getElementById('bqfwarn');
+const drawFiles=()=>{fl.innerHTML=files.map((x,k)=>`<li><span>${esc(x.name)}</span><button type="button" data-k="${k}" aria-label="Remove ${esc(x.name)}">Remove</button></li>`).join('');
+ fw.hidden=!files.length;fw.innerHTML=files.length?`<b>Please attach these files in the chat before you send.</b> The page cannot attach them for you. Files: ${files.map(x=>esc(x.name)).join(', ')}`:''};
+document.getElementById('bqpick').addEventListener('click',()=>fi.click());
+fi.addEventListener('change',()=>{const bad=[];[...fi.files].forEach(x=>{if(!OK.test(x.name))bad.push(x.name);else if(!files.some(y=>y.name===x.name&&y.size===x.size))files.push({name:x.name,size:x.size})});fi.value='';
+ fe.textContent=bad.length?`Only PDF, Excel, Word, JPG or PNG files can be added. Not added: ${bad.join(', ')}`:'';drawFiles()});
+fl.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;files.splice(+b.dataset.k,1);drawFiles();const nb=fl.querySelector('button')||document.getElementById('bqpick');nb.focus()});
+/* checks */
+const el=n=>f.elements[n];
+const setErr=(n,t)=>{const i=el(n),s=document.getElementById('e-'+n);if(!s)return;s.textContent=t;if(i&&i.setAttribute)i.setAttribute('aria-invalid',t?'true':'false')};
+const clr=i=>{if(i&&i.name)setErr(i.name,'')};
+f.addEventListener('input',e=>clr(e.target));f.addEventListener('change',e=>{if(e.target.name&&e.target.name!=='docs')clr(e.target)});
+const phoneOk=v=>{const d=v.replace(/[\s().-]/g,'');return /^(\+?91|0)?[6-9]\d{9}$/.test(d)||/^\+\d{10,15}$/.test(d)};
+const check=()=>{const v=n=>String(el(n).value||'').trim();const e={};
+ if(!v('mat'))e.mat='Choose a material, or pick "Not sure, please suggest".';
+ const q=v('qty').replace(/,/g,'');if(!q)e.qty='Enter the quantity.';else if(!/^\d+(\.\d+)?$/.test(q)||+q<=0)e.qty='Enter the quantity as a number, e.g. 5000.';
+ if(!v('purpose'))e.purpose='Choose what the material is for.';
+ if(!v('addr'))e.addr='Enter the delivery address.';
+ if(!v('city'))e.city='Enter the city.';
+ if(!v('state'))e.state='Choose the state.';
+ if(!v('pin'))e.pin='Enter the PIN code.';else if(!/^[1-9]\d{5}$/.test(v('pin')))e.pin='Enter a 6-digit PIN code, e.g. 560001.';
+ if(v('need')&&v('need')<iso(today()))e.need='Pick today or a later date.';
+ if(!v('name'))e.name='Enter your name.';
+ if(!v('phone'))e.phone='Enter your phone number.';else if(!phoneOk(v('phone')))e.phone='Enter a 10-digit mobile number, or add the country code with +.';
+ if(v('email')&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email')))e.email='Check the email address.';
+ ['mat','qty','purpose','addr','city','state','pin','need','name','phone','email'].forEach(n=>setErr(n,e[n]||''));
+ const first=Object.keys(e)[0];if(first){el(first).focus();msg.textContent=`Please fix ${Object.keys(e).length===1?'the field':'the '+Object.keys(e).length+' fields'} marked in red.`;return null}
+ const docs=[...f.querySelectorAll('input[name=docs]:checked')].map(x=>x.value);
+ return {mat:v('mat'),qty:q,unit:v('unit'),purpose:v('purpose'),spec:v('spec'),docs,addr:v('addr'),city:v('city'),state:v('state'),pin:v('pin'),need:v('need'),name:v('name'),phone:v('phone'),co:v('co'),email:v('email')}};
+const text=(d,wa)=>{const H=s=>wa?`*${s}*`:s.toUpperCase();const r=d.mat===NS?'':range(d.mat);
+ const nd=d.need?fmt(new Date(d.need+'T00:00:00')):'Not given';
+ return [wa?'*Geosynthetics enquiry*':'Geosynthetics enquiry','',
+ H('Your requirement'),`Material: ${d.mat}`,`Quantity: ${d.qty} ${d.unit}`,`Purpose: ${d.purpose}`,`Specification: ${d.spec||'Not given'}`,'',
+ H('BOQ or drawing'),files.length?`Files to attach (${files.length}): ${files.map(x=>x.name).join(', ')}`:'No files',
+ '',H('Documents needed'),d.docs.length?d.docs.map(x=>'- '+x).join('\n'):'None asked','',
+ H('Delivery'),`Address: ${d.addr}`,`${d.city}, ${d.state} ${d.pin}`,`Needed on site: ${nd}`,`Expected delivery: ${r?r+' (estimate, to be confirmed with the quote)':'To be confirmed with the quote'}`,'',
+ H('Contact'),`Name: ${d.name}`,`Phone: ${d.phone}`,`Company: ${d.co||'Not given'}`,`Email: ${d.email||'Not given'}`,'',
+ 'Sent from the Geosynthetics India website'].join('\n')};
+const WA=String(ENQUIRY_WHATSAPP||'').replace(/\D/g,''),waOk=/^\d{10,15}$/.test(WA);
+const EM=String(ENQUIRY_EMAIL||'').trim(),emOk=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(EM);
+const bwa=document.getElementById('bqwa'),bem=document.getElementById('bqem'),to=document.getElementById('bqto');
+bwa.setAttribute('aria-disabled',String(!waOk));bem.setAttribute('aria-disabled',String(!emOk));
+if(!waOk&&!emOk)msg.textContent='Sending on WhatsApp and by email opens soon. You can fill the form and copy your enquiry now.';
+else{to.hidden=false;to.textContent=[waOk?`WhatsApp: +${WA}`:'',emOk?`Email: ${EM}`:''].filter(Boolean).join('  ·  ')}
+const att=()=>files.length?` Please attach these files in the chat before you send: ${files.map(x=>x.name).join(', ')}.`:'';
+/* plain links open outside the page frame; the link is filled in only after the checks pass */
+bwa.addEventListener('click',e=>{if(!waOk){e.preventDefault();return}const d=check();if(!d){e.preventDefault();return}
+ bwa.href=`https://wa.me/${WA}?text=${encodeURIComponent(text(d,true))}`;msg.textContent='WhatsApp should open in a new tab with your enquiry written out.'+att()+' Your enquiry reaches us only when you press send in WhatsApp.'});
+bem.addEventListener('click',e=>{if(!emOk){e.preventDefault();return}const d=check();if(!d){e.preventDefault();return}
+ bem.href=`mailto:${encodeURIComponent(EM).replace(/%40/g,'@')}?subject=${encodeURIComponent(`Geosynthetics enquiry: ${d.mat}, ${d.qty} ${d.unit}`)}&body=${encodeURIComponent(text(d,false))}`;
+ msg.textContent='Your email app should open with your enquiry written out.'+att()+` Your enquiry reaches us only when you press send there. If no email app opened, use Copy enquiry and send it to ${EM}.`});
+document.getElementById('bqcp').addEventListener('click',()=>{const d=check();if(!d)return;const t=text(d,false);out.value=t;
+ const fall=()=>{out.hidden=false;out.focus();out.select();msg.textContent='Your browser did not allow copying here. Select the text below and copy it.'};
+ const done=()=>{out.hidden=true;msg.textContent='Enquiry copied. You can paste it into a message or an email.'+att()};
+ try{if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(done,()=>{out.hidden=false;out.select();try{document.execCommand('copy')?done():fall()}catch(x){fall()}});else{out.hidden=false;out.select();document.execCommand('copy')?done():fall()}}catch(x){fall()}});
+}
+/* how we work: return arrow from step 7 to step 2 */
+{const fc=document.getElementById('fc'),pa=document.getElementById('fcpath'),tx=document.getElementById('fctxt');
+const draw=()=>{const c=fc.getBoundingClientRect(),g=id=>{const b=document.getElementById(id).getBoundingClientRect();return{l:b.left-c.left,r:b.right-c.left,t:b.top-c.top,b:b.bottom-c.top}};
+ const a=g('fs7'),b=g('fs2'),H=fc.clientHeight,W=fc.clientWidth;
+ if(a.l>b.r){const x=a.l-20,y=H-26,cx=(b.l+b.r)/2,ay=a.t+(a.b-a.t)/2;
+  pa.setAttribute('d',`M${a.l} ${ay}H${x}V${y}H${cx}V${b.b+4}`);tx.setAttribute('x',(cx+x)/2);tx.setAttribute('y',y+18);tx.setAttribute('text-anchor','middle');tx.removeAttribute('transform')}
+ else{const x=W-18,ay=a.t+(a.b-a.t)/2,by=b.t+(b.b-b.t)/2;
+  pa.setAttribute('d',`M${a.r} ${ay}H${x}V${by}H${b.r+4}`);const my=(ay+by)/2;tx.setAttribute('x',x-7);tx.setAttribute('y',my);tx.setAttribute('text-anchor','middle');tx.setAttribute('transform',`rotate(-90 ${x-7} ${my})`)}};
+draw();if('ResizeObserver' in window)new ResizeObserver(draw).observe(fc);window.addEventListener('resize',draw);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);}
+
+/* scroll reveal and counters */
+{const red=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!red&&'IntersectionObserver' in window){const els=document.querySelectorAll('main .m, main h2, .li, .rows li, .mx');els.forEach(e=>e.classList.add('rv'));const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(e=>io.observe(e));
+ document.querySelectorAll('#figs b').forEach(b=>{const n=+b.textContent;let k=0;const t=setInterval(()=>{k++;b.textContent=Math.round(n*k/20);if(k>=20)clearInterval(t)},40)});}}
+const Q=JSON.parse(document.getElementById('faqld').textContent).mainEntity;
+document.getElementById('fq').innerHTML=Q.map(x=>`<details><summary>${esc(x.name)}</summary><p>${esc(x.acceptedAnswer.text)}</p></details>`).join('');
+document.getElementById('upd').textContent="Last updated "+UPDATED+".";
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
