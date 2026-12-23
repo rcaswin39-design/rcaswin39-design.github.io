@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://buygeosyntheticsindia.in/sitemap.xml
+Sitemap: https://buygeosyntheticsindia.com/sitemap.xml
