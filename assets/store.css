@@ -314,3 +314,7 @@ details[open] summary::after{content:"\2212"}
 @media(max-width:860px){.pvg{grid-template-columns:minmax(0,1fr)}.pvi{aspect-ratio:16/9}}
 @media(max-width:640px){.topbar .tw{gap:8px 12px}.tq{min-height:40px;padding:0 12px}.tsearch{order:3;flex-basis:100%}}
 @media (prefers-reduced-motion:reduce){.tile,.m,.ve article,.li,.cs{transition:none}.tile:hover{transform:none}}
+/* Product photos on tiles (28 Dec 2026) */
+.tile .ic{position:relative}
+.tile .ai{position:absolute;left:8px;bottom:8px;display:inline-block;font-size:11px;font-weight:600;line-height:1.3;padding:2px 8px;border-radius:999px;background:rgba(20,33,61,.88);color:#fff}
+.pic .ai{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--navy,#14213d);color:#fff;margin-left:6px}
