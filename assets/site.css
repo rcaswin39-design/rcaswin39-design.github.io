@@ -102,7 +102,10 @@ summary::after{color:var(--hi)}
 /* Product photos on material pages (28 Dec 2026) */
 .content>section.photos{padding:0;overflow:hidden}
 .photos .ph{display:grid;gap:2px;background:var(--line)}
-.photos .ph.two{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.photos .ph.two{grid-template-columns:repeat(2,1fr)}
+.photos .ph.two figure:first-child:nth-last-child(2n+1){grid-column:1/-1}
+.photos .ph.two figure:first-child:nth-last-child(2n+1) img{aspect-ratio:16/9}
+@media(max-width:560px){.photos .ph.two{grid-template-columns:1fr}.photos .ph.two figure img{aspect-ratio:4/3}}
 .photos figure{margin:0;background:var(--card);display:flex;flex-direction:column}
 .photos img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--panel)}
 .photos .ph:not(.two) img{aspect-ratio:16/9}
